@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>SONARA — All your music, flowing in one place</title>
+<title>SONARA: All your music, flowing in one place</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&family=Newsreader:ital,opsz,wght@1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
@@ -255,9 +255,9 @@ main{padding-bottom:10px}
 .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:left}
 @media(max-width:920px){.feat-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.feat-grid{grid-template-columns:1fr}}
-.feat{background:var(--card);border:1px solid var(--card-line);border-radius:20px;padding:22px;transition:transform .25s,box-shadow .25s}
+.feat{background:var(--card);border:1px solid var(--card-line);border-radius:28px;padding:22px;transition:transform .25s,box-shadow .25s}
 .feat:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
-.feat .fic{width:44px;height:44px;border-radius:13px;background:var(--accent-soft);color:var(--accent-deep);display:grid;place-items:center;margin-bottom:14px}
+.feat .fic{width:44px;height:44px;border-radius:16px;background:var(--accent-soft);color:var(--accent-deep);display:grid;place-items:center;margin-bottom:14px}
 .feat .fic .ic{width:21px;height:21px}
 .feat h3{font-size:18.5px;margin:0 0 7px;letter-spacing:-.02em;font-weight:800}
 .feat p{margin:0;font-size:14.5px;line-height:1.65;color:var(--ink-2)}
@@ -1347,7 +1347,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
   body.is-playing .dk-lyrics span{animation:none!important}
 }
 
-.poc-card{background:var(--card);border:1px solid var(--card-line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.poc-card{background:var(--card);border:1px solid var(--card-line);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
 .poc-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
 .poc-lyr{grid-column:1/-1}
 .poc-jam{grid-column:1/-1}
@@ -1355,7 +1355,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 @media(max-width:920px){.poc-dl{grid-column:span 1}}
 .poc-demo{margin:0;border-top:none;padding:0}
 .poc-body{padding:20px 22px 22px}
-.poc-card .fic{width:44px;height:44px;border-radius:13px;background:var(--accent-soft);color:var(--accent-deep);display:grid;place-items:center;margin-bottom:14px;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.poc-card .fic{width:44px;height:44px;border-radius:16px;background:var(--accent-soft);color:var(--accent-deep);display:grid;place-items:center;margin-bottom:14px;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
 .poc-card .fic .ic{width:21px;height:21px}
 .poc-card:hover .fic{transform:rotate(-8deg) scale(1.1)}
 .poc-card h3{font-size:18.5px;margin:0 0 7px;letter-spacing:-.02em;font-weight:800}
@@ -1364,7 +1364,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 .poc-np{background:var(--panel);color:var(--on-panel);display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:14px 30px;align-items:center;padding:24px 26px;min-height:244px}
 .poc-np-label{color:var(--accent-2);margin-bottom:14px}
 .poc-song{display:flex;align-items:center;gap:13px;min-width:0}
-.poc-cover{width:48px;height:48px;border-radius:13px;flex:none;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.poc-cover{width:48px;height:48px;border-radius:16px;flex:none;box-shadow:0 8px 20px rgba(0,0,0,.35)}
 .poc-song-meta{display:flex;flex-direction:column;line-height:1.3;min-width:0}
 .poc-song-t{font-weight:800;font-size:16.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .poc-song-a{font-size:13px;color:var(--on-panel-2);font-weight:600}
@@ -1394,7 +1394,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 .poc-dl-title{font-size:17px;font-weight:800;letter-spacing:-.02em}
 .poc-dl-meta{font-size:12.5px;font-weight:700;color:var(--pl-mut)}
 .poc-dl-row{display:flex;align-items:center;gap:13px;padding:11px 0;border-top:1px solid var(--pl-line)}
-.poc-thumb{width:42px;height:42px;border-radius:12px;flex:none}
+.poc-thumb{width:42px;height:42px;border-radius:14px;flex:none}
 .poc-dl-mid{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
 .poc-dl-mid .fd-file{color:var(--pl-ink)}
 .poc-dl-mid .fd-pct{color:var(--pl-mut)}
@@ -1416,7 +1416,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 .fdemo.poc-home{gap:14px}
 .poc-home .fd-label{color:var(--pl-mut)}
 .poc-posters{display:flex;gap:12px}
-.poc-poster{flex:1;min-width:0;height:96px;border-radius:16px;display:flex;flex-direction:column;justify-content:flex-end;padding:11px 13px;color:#FFF9ED;box-shadow:0 10px 22px rgba(27,24,19,.16)}
+.poc-poster{flex:1;min-width:0;height:96px;border-radius:20px;display:flex;flex-direction:column;justify-content:flex-end;padding:11px 13px;color:#FFF9ED;box-shadow:0 10px 22px rgba(27,24,19,.16)}
 .poc-poster b{font-size:14.5px;font-weight:800;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 8px rgba(0,0,0,.3)}
 .poc-poster i{font-style:normal;font-size:12px;font-weight:600;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .poc-chips{display:flex;gap:7px;flex-wrap:wrap}
@@ -1430,7 +1430,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 .poc-sq-bar{display:flex;align-items:center;gap:9px;background:var(--panel-2);border:1px solid var(--panel-line);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:600;color:var(--on-panel)}
 .poc-sq-bar .ic{width:15px;height:15px;color:var(--on-panel-2)}
 .poc-sq-rows{display:flex;flex-direction:column}
-.poc-sq-row{display:flex;align-items:center;gap:12px;padding:8px;border-radius:13px;min-width:0}
+.poc-sq-row{display:flex;align-items:center;gap:12px;padding:8px;border-radius:16px;min-width:0}
 .poc-sq-row.on{background:rgba(255,255,255,.07)}
 .poc-sq-mid{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
 .poc-sq-mid b{font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -1453,15 +1453,15 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 .fdemo.poc-theme{flex-direction:column;align-items:stretch;justify-content:center;gap:14px}
 .mtwin{--mwb:#FFF9ED;--mws:#FFFDF7;--mwi:#1B1813;--mwm:#8A8378;--mwl:#E7D3B3;--mwa:#FF4E24;--mwp:#E8BA0F;--mwpi:#1B1813;
   display:grid;grid-template-columns:58px minmax(0,1fr);grid-template-areas:"rail main" "bottom bottom";
-  background:var(--mwb);color:var(--mwi);border:1px solid var(--mwl);border-radius:18px;overflow:hidden;
+  background:var(--mwb);color:var(--mwi);border:1px solid var(--mwl);border-radius:26px;overflow:hidden;
   box-shadow:0 14px 30px rgba(27,24,19,.14);text-align:left}
 .mt-rail{grid-area:rail;background:var(--mws);border-right:1px solid var(--mwl);padding:10px 7px;display:flex;flex-direction:column;gap:3px}
 .mt-logo{width:16px;height:16px;border-radius:50%;background:var(--mwa);margin:1px 0 8px 3px;flex:none}
-.mt-nav{font-size:8.5px;font-weight:800;letter-spacing:.04em;padding:4px 6px;border-radius:8px;color:var(--mwm);white-space:nowrap}
+.mt-nav{font-size:8.5px;font-weight:800;letter-spacing:.04em;padding:4px 6px;border-radius:12px;color:var(--mwm);white-space:nowrap}
 .mt-nav.on{background:var(--mwi);color:var(--mwb)}
 .mt-main{grid-area:main;padding:11px 12px 10px;display:flex;flex-direction:column;min-width:0}
 .mt-h{font-size:14.5px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
-.mt-poster{margin-top:8px;background:var(--mwp);color:var(--mwpi);border-radius:13px;padding:8px 10px;position:relative;box-shadow:0 8px 18px rgba(27,24,19,.13)}
+.mt-poster{margin-top:8px;background:var(--mwp);color:var(--mwpi);border-radius:18px;padding:8px 10px;position:relative;box-shadow:0 8px 18px rgba(27,24,19,.13)}
 .mt-pill{display:inline-block;font-size:7.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;background:var(--mwpi);color:var(--mwp);border-radius:99px;padding:2px 6px}
 .mt-poster b{display:block;font-size:12.5px;font-weight:800;margin-top:4px;line-height:1.2}
 .mt-poster i{display:block;font-style:normal;font-size:9.5px;font-weight:600;opacity:.75}
@@ -1470,13 +1470,13 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 .mt-rows{display:flex;flex-direction:column;margin-top:4px}
 .mt-row{display:flex;align-items:center;gap:8px;padding:5px 2px;border-top:1px solid var(--mwl);min-width:0}
 .mt-row:first-child{border-top:none}
-.mt-thumb{width:22px;height:22px;border-radius:7px;flex:none}
+.mt-thumb{width:22px;height:22px;border-radius:10px;flex:none}
 .mt-rmid{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
 .mt-rmid b{font-size:11px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mt-rmid i{font-style:normal;font-size:9px;color:var(--mwm);font-weight:600}
 .mt-dur{font-size:9px;color:var(--mwm);font-weight:700;font-variant-numeric:tabular-nums;flex:none}
 .mt-bottom{grid-area:bottom;display:flex;align-items:center;gap:8px;border-top:1px solid var(--mwl);padding:7px 10px;background:var(--mwb)}
-.mt-bthumb{width:20px;height:20px;border-radius:6px;flex:none}
+.mt-bthumb{width:20px;height:20px;border-radius:10px;flex:none}
 .mt-bmid{display:flex;flex-direction:column;line-height:1.2;min-width:0}
 .mt-bmid b{font-size:10px;font-weight:800;white-space:nowrap}
 .mt-bmid i{font-style:normal;font-size:8.5px;color:var(--mwm);font-weight:600}
@@ -1598,7 +1598,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 .uiwin .poc-chips span{font-size:9.5px;padding:3px 9px;border-color:var(--mwl);color:var(--mwi)}
 .uiwin .poc-chips span.on{background:var(--mwi);color:var(--mwb);border-color:var(--mwi)}
 .uiwin .poc-posters{margin-top:10px;gap:9px}
-.uiwin .poc-poster{height:82px;border-radius:13px;padding:8px 10px}
+.uiwin .poc-poster{height:82px;border-radius:18px;padding:8px 10px}
 .uiwin .poc-poster b{font-size:11.5px}
 .uiwin .poc-poster i{font-size:9.5px}
 .uiwin .poc-onair{margin-top:11px;padding-top:10px;border-top-color:var(--mwl)}
@@ -1609,9 +1609,9 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 .uiwin .poc-sq-bar{margin-top:9px;background:var(--mws);border:1.5px solid var(--mwi);color:var(--mwi);padding:7px 12px;font-size:11.5px;border-radius:999px}
 .uiwin .poc-sq-bar .ic{width:13px;height:13px;color:var(--mwm)}
 .uiwin .poc-sq-rows{margin-top:2px}
-.uiwin .poc-sq-row{padding:5px 6px;border-radius:10px}
+.uiwin .poc-sq-row{padding:5px 6px;border-radius:14px}
 .uiwin .poc-sq-row.on{background:rgba(27,24,19,.07)}
-.uiwin .poc-thumb{width:30px;height:30px;border-radius:9px}
+.uiwin .poc-thumb{width:30px;height:30px;border-radius:12px}
 .uiwin .poc-sq-mid b{font-size:11.5px;color:var(--mwi)}
 .uiwin .poc-sq-mid i{font-size:9.5px;color:var(--mwm)}
 .uiwin .poc-sq-d{font-size:9.5px;color:var(--mwm)}
@@ -1621,7 +1621,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 .uiwin .fd-bar i{background:var(--mwa)}
 @keyframes sqRow{0%,26%{background:rgba(27,24,19,.08);transform:translateX(4px)}40%,88%{background:rgba(27,24,19,0);transform:none}100%{background:rgba(27,24,19,.08);transform:translateX(4px)}}
 
-.ui-acct{display:flex;align-items:center;gap:9px;margin-top:9px;background:var(--mws);border:1px solid var(--mwl);border-radius:12px;padding:7px 9px}
+.ui-acct{display:flex;align-items:center;gap:9px;margin-top:9px;background:var(--mws);border:1px solid var(--mwl);border-radius:16px;padding:7px 9px}
 .ui-avatar{width:26px;height:26px;border-radius:50%;background:#3F9D63;color:#FFF9ED;font-size:11px;font-weight:800;display:grid;place-items:center;flex:none}
 .ui-acct-mid{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
 .ui-acct-mid b{font-size:11.5px;font-weight:800}
@@ -1651,7 +1651,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 .mt-main.ui-np-main{flex-direction:row;gap:18px}
 .ui-np-left{flex:0 0 218px;min-width:0;display:flex;flex-direction:column}
 .ui-np-right{flex:1;min-width:0;display:flex;flex-direction:column;border-left:1px solid var(--mwl);padding-left:18px}
-.ui-np-art{height:104px;border-radius:14px;position:relative;box-shadow:0 10px 22px rgba(0,0,0,.4);margin-bottom:10px;flex:none}
+.ui-np-art{height:104px;border-radius:20px;position:relative;box-shadow:0 10px 22px rgba(0,0,0,.4);margin-bottom:10px;flex:none}
 .ui-np-moon{position:absolute;top:12%;right:12%;width:26px;height:26px;border-radius:50%;background:#FFEFC4;box-shadow:0 0 22px rgba(255,230,170,.8)}
 .uiwin-dark .poc-np-label{color:var(--mwa);margin-bottom:8px}
 .uiwin-dark .poc-song-t{font-size:14.5px;color:var(--mwi)}
@@ -1688,7 +1688,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 .ui-av{position:absolute;width:15%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;color:#FFF9ED;border:3px solid var(--mwb);z-index:1}
 .ui-av svg{width:56%;height:56%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ui-jamfoot{display:flex;align-items:center;justify-content:center;gap:10px 16px;flex-wrap:wrap}
-.ui-jamcode{display:inline-flex;align-items:center;gap:11px;border:1.5px dashed color-mix(in srgb,var(--mwa) 55%,transparent);border-radius:12px;padding:7px 14px}
+.ui-jamcode{display:inline-flex;align-items:center;gap:11px;border:1.5px dashed color-mix(in srgb,var(--mwa) 55%,transparent);border-radius:16px;padding:7px 14px}
 .ui-jamcode-label{font-size:8.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--mwm)}
 .ui-jamcode b{font-size:15px;font-weight:800;letter-spacing:.22em;color:var(--mwi)}
 .ui-jamstat{display:inline-flex;align-items:center;gap:7px;font-size:10.5px;font-weight:700;color:var(--mwm)}
@@ -1808,6 +1808,71 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
   #features .poc-jamdemo .ui-orbit{width:66cqw}
   #features .poc-jamdemo .mtwin{flex:none;align-self:flex-start;width:calc(100cqw / ((75cqw - 8px) / (145px + 66cqw)));transform:scale(calc((75cqw - 8px) / (145px + 66cqw)));transform-origin:top left}
 }
+
+/* Feature demo windows fill their demo frame instead of being scaled down:
+   the scaled windows were taller than the frame's fixed 4/3 box, so the
+   frame clipped them with a straight edge, the window's bottom strip and
+   its rounded bottom corners never rendered. Filling the frame makes the
+   window's own border-radius show on all four corners at every width. */
+#features .poc-demo>.mtwin{flex:1 1 auto!important;align-self:stretch!important;width:auto!important;transform:none!important}
+@media(max-width:620px){
+  /* Single-column phones: give the demo frames a taller ratio so the filled
+     windows keep their inner layout (posters, orbit) instead of crushing it. */
+  #features .poc-demo{aspect-ratio:10/9}
+  #features .poc-jamdemo{aspect-ratio:1/1}
+  #features .poc-jamdemo .ui-orbit{width:min(60cqw,152px)}
+  /* Now-playing demo at full frame width: free the song title from the EQ
+     meter, let the tab row wrap, and set the lyric lines a touch smaller so
+     the right column fits without spilling over the lyric-card label. */
+  #features .poc-np .poc-eq{display:none}
+  #features .poc-np .poc-song-t{font-size:14px}
+  #features .poc-np .ui-tabs{flex-wrap:wrap;gap:5px 9px;margin-bottom:9px}
+  #features .poc-np .ui-tabs span{font-size:8px;letter-spacing:.05em}
+  #features .poc-np .poc-line{font-size:11px;line-height:1.28}
+  #features .poc-demo.poc-np{aspect-ratio:1/1}
+  /* Narrow the now-playing column and drop the shuffle/repeat buttons so the
+     lyrics column gets the width, its lines stop wrapping onto the label. */
+  #features .poc-np .ui-np-left{flex-basis:41%}
+  #features .poc-np .ui-ctl{width:19px;height:19px}
+  #features .poc-np .ui-ctl.ui-play{width:25px;height:25px}
+  #features .poc-np .ui-ctl:first-child,#features .poc-np .ui-ctl:last-child{display:none}
+  #features .poc-np .ui-lyrcard{padding-top:8px}
+}
+
+/* Overlap fixes for the feature demo windows. Each window's inner content
+   has a natural height; when a frame is shorter than that, the content
+   spills over its neighbours: the search rows over the Up Next block, the
+   jam orbit over the title and kicker, the jam footer over the bottom
+   strip. The frames below give the two tight windows the height their
+   content needs at the widths where they were squeezed, and the meta
+   lines that used to wrap onto a second line (pushing a window's rows
+   past its frame) now stay on one line with an ellipsis. */
+#features .poc-sq .poc-sq-mid i,
+#features .mt-bmid i,
+#features .mt-rmid i,
+#features .ui-acct-mid i{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(min-width:921px){
+  /* Search card sits in a single narrow column here: a taller frame so
+     its three rows and the Up Next block fit without touching. */
+  #features .poc-demo.poc-sq{aspect-ratio:5/6}
+}
+@media(max-width:620px){
+  #features .poc-demo.poc-sq{aspect-ratio:1/1}
+  #features .poc-demo.poc-home{aspect-ratio:1/1}
+  /* Jam card: taller frame, a smaller orbit and a tighter footer, so the
+     orbit and its avatars clear the title and kicker above, and the
+     session footer clears the bottom strip below. */
+  #features .poc-jamdemo{aspect-ratio:6/7}
+  #features .poc-jamdemo .ui-orbit{width:min(52cqw,136px)}
+  #features .poc-jamdemo .ui-orbit-wrap{gap:8px;padding-top:4px}
+  #features .poc-jamdemo .ui-jamfoot{gap:6px 10px}
+  #features .poc-jamdemo .ui-jamcode{padding:6px 12px;gap:9px}
+  #features .poc-jamdemo .ui-jamcode b{font-size:13.5px}
+  #features .poc-jamdemo .ui-jamstat{font-size:9.5px}
+}
+@media(max-width:380px){
+  #features .poc-jamdemo .ui-orbit{width:min(40cqw,112px)}
+}
 </style>
 </head>
 <body>
@@ -1836,9 +1901,9 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 <div class="inner">
 
   <header class="hero">
-    <span class="badge" data-i18n="hero_badge"><span class="dot-live">NEW</span> SONARA 1.2 — Jamming Together has arrived</span>
+    <span class="badge" data-i18n="hero_badge"><span class="dot-live">NEW</span> SONARA 1.2: Jamming Together</span>
     <h1 data-i18n="hero_h1">All your music,<br><span class="it">flowing</span> in one place.</h1>
-    <p class="lede" data-i18n="hero_lede">One search, one queue, one library — synced lyrics, podcasts, downloads and listening together with friends, wrapped in a free Android player you can theme your own way.</p>
+    <p class="lede" data-i18n="hero_lede">One search, one queue, one library: synced lyrics, podcasts, downloads and listening together with friends, wrapped in a free Android player you can theme your own way.</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="https://github.com/Trumphies/sonara/releases/tag/v1.2" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span> <span data-i18n="hero_dl">Download for Android</span></a>
       <a class="btn btn-ghost" href="https://github.com/Trumphies/sonara" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span> <span data-i18n="hero_star">Star on GitHub</span></a>
@@ -1857,7 +1922,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
       </div>
       <div id="demoStage">
       <div class="phone" id="player">
-        <section class="scr scr-home on" data-scr="home" aria-label="SONARA Home — app preview">
+        <section class="scr scr-home on" data-scr="home" aria-label="SONARA Home, app preview">
           <div class="ap-head">
             <span class="ap-avatar" aria-hidden="true">F</span>
             <div class="ap-greet"><span class="ap-greet-hi" id="greetWord">Good evening,</span><span class="ap-greet-name">friend 👋</span></div>
@@ -1903,7 +1968,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
           <div class="poster-row" id="workRow"></div>
         </section>
 
-        <section class="scr scr-search" data-scr="search" aria-label="SONARA Search — app preview">
+        <section class="scr scr-search" data-scr="search" aria-label="SONARA Search, app preview">
           <h3 class="ap-h">Search</h3>
           <label class="ap-search">
             <span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
@@ -1935,9 +2000,9 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
           <div class="ar-list" id="searchList"></div>
         </section>
 
-        <section class="scr scr-lib" data-scr="library" aria-label="SONARA Library — app preview">
+        <section class="scr scr-lib" data-scr="library" aria-label="SONARA Library, app preview">
           <h3 class="ap-h">Library</h3>
-          <p class="ap-sub">Your playlists, liked songs and history — on your phone first, synced when you sign in.</p>
+          <p class="ap-sub">Your playlists, liked songs and history, on your phone first, synced when you sign in.</p>
           <div class="lib-grid">
             <div class="lib-tile">
               <span class="lib-ic heart"><span class="ic"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span></span>
@@ -1973,7 +2038,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
           <div class="ar-list" id="libList"></div>
         </section>
 
-        <section class="scr scr-jam" data-scr="jam" aria-label="SONARA Jamming Together — app preview">
+        <section class="scr scr-jam" data-scr="jam" aria-label="SONARA Jamming Together, app preview">
           <div class="jam-head">
             <button class="ap-bell" id="jamBack" aria-label="Back to Home"><span class="ic"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></span></button>
             <span class="jam-head-t">Jamming Together</span>
@@ -1996,10 +2061,10 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
             <button class="btn-join" id="jamJoin" type="button">Join</button>
           </div>
           <ul class="jam-points">
-            <li><span class="jp-dot"></span><span><b>Share a code</b> — Friends join from any phone, no extra app.</span></li>
-            <li><span class="jp-dot"></span><span><b>Everyone adds songs</b> — Add from search, mixes or your library.</span></li>
-            <li><span class="jp-dot"></span><span><b>Vote the queue</b> — The most upvoted song plays next.</span></li>
-            <li><span class="jp-dot"></span><span><b>React and chat live</b> — Reactions float, chat stays in the session.</span></li>
+            <li><span class="jp-dot"></span><span><b>Share a code</b>: Friends join from any phone, no extra app.</span></li>
+            <li><span class="jp-dot"></span><span><b>Everyone adds songs</b>: Add from search, mixes or your library.</span></li>
+            <li><span class="jp-dot"></span><span><b>Vote the queue</b>: The most upvoted song plays next.</span></li>
+            <li><span class="jp-dot"></span><span><b>React and chat live</b>: Reactions float, chat stays in the session.</span></li>
           </ul>
         </section>
 
@@ -2021,7 +2086,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
           </nav>
         </div>
 
-        <section class="np" id="npView" aria-label="Now playing — app preview" inert>
+        <section class="np" id="npView" aria-label="Now playing, app preview" inert>
           <div class="np-top">
             <button class="np-iconbtn" id="npClose" aria-label="Back"><span class="ic"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
             <div class="np-toggle" role="group" aria-label="Song or video">
@@ -2045,7 +2110,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
             <span class="np-pill np-pill-duo">
               <button id="likeBtn" aria-label="Like this song" title="Like"><span class="ic"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span></button>
               <span class="np-div" aria-hidden="true"></span>
-              <button id="dislikeBtn" aria-label="Dislike — skip and remove from the queue" title="Dislike — skips and removes this song"><span class="ic"><svg viewBox="0 0 24 24"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H6.72a2 2 0 0 0-2 1.79l-1.38 9A2 2 0 0 0 5.33 15H10z"/><line x1="2" y1="15" x2="2" y2="9"/></svg></span></button>
+              <button id="dislikeBtn" aria-label="Dislike, skip and remove from the queue" title="Dislike, skips and removes this song"><span class="ic"><svg viewBox="0 0 24 24"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H6.72a2 2 0 0 0-2 1.79l-1.38 9A2 2 0 0 0 5.33 15H10z"/><line x1="2" y1="15" x2="2" y2="9"/></svg></span></button>
             </span>
             <button class="np-pill" id="commentBtn"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span> Comment</button>
             <button class="np-pill" id="saveBtn"><span class="ic"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span> Save</button>
@@ -2056,7 +2121,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
             <span id="durTime">3:25</span>
           </div>
           <div class="np-controls">
-            <button class="np-ctl" id="shuffleBtn" aria-label="Shuffle" aria-pressed="false" title="Shuffle — reorders Up Next"><span class="ic"><svg viewBox="0 0 24 24"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></span></button>
+            <button class="np-ctl" id="shuffleBtn" aria-label="Shuffle" aria-pressed="false" title="Shuffle, reorders Up Next"><span class="ic"><svg viewBox="0 0 24 24"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></span></button>
             <button class="np-ctl" id="prevBtn" aria-label="Previous track"><span class="ic"><svg viewBox="0 0 24 24"><polygon points="19 20 9 12 19 4 19 20" fill="currentColor" stroke="none"/><line x1="5" y1="19" x2="5" y2="5"/></svg></span></button>
             <button class="np-ctl np-play" id="playBtn" aria-label="Play"><span class="ic"><svg viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3" fill="currentColor" stroke="none"/></svg></span></button>
             <button class="np-ctl" id="nextBtn" aria-label="Next track"><span class="ic"><svg viewBox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4" fill="currentColor" stroke="none"/><line x1="19" y1="5" x2="19" y2="19"/></svg></span></button>
@@ -2070,7 +2135,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
           <div class="np-panes">
             <div id="queuePane"><div class="ar-list ar-list-dark" id="queueList"></div></div>
             <div class="lyric-pane" id="lyricPane">
-              <p class="big">“Instrumental — no words,<br>just the instruments.”</p>
+              <p class="big">“Instrumental, no words,<br>just the instruments.”</p>
               <p class="small">Every demo song on this page is an instrumental recording, so the lyrics panel shows this one line for all of them. In the app, synced lyrics light up line by line for songs that have them.</p>
               <p class="small" style="margin-top:14px">Music: Kevin MacLeod (incompetech.com) · Creative Commons Attribution 4.0</p>
             </div>
@@ -2146,7 +2211,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
             </div>
             <div class="dk-scr" data-dscr="library">
               <h3 class="dk-h">Library</h3>
-              <p class="ap-sub">Your playlists, liked songs and history — on this PC first, synced when you sign in.</p>
+              <p class="ap-sub">Your playlists, liked songs and history, on this PC first, synced when you sign in.</p>
               <div class="lib-grid">
                 <div class="lib-tile">
                   <span class="lib-ic heart"><span class="ic"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span></span>
@@ -2207,10 +2272,10 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
                   <button class="btn-join" id="dJamJoin" type="button">Join</button>
                 </div>
                 <ul class="jam-points">
-                  <li><span class="jp-dot"></span><span><b>Share a code</b> — Friends join from any phone, no extra app.</span></li>
-                  <li><span class="jp-dot"></span><span><b>Everyone adds songs</b> — Add from search, mixes or your library.</span></li>
-                  <li><span class="jp-dot"></span><span><b>Vote the queue</b> — The most upvoted song plays next.</span></li>
-                  <li><span class="jp-dot"></span><span><b>React and chat live</b> — Reactions float, chat stays in the session.</span></li>
+                  <li><span class="jp-dot"></span><span><b>Share a code</b>: Friends join from any phone, no extra app.</span></li>
+                  <li><span class="jp-dot"></span><span><b>Everyone adds songs</b>: Add from search, mixes or your library.</span></li>
+                  <li><span class="jp-dot"></span><span><b>Vote the queue</b>: The most upvoted song plays next.</span></li>
+                  <li><span class="jp-dot"></span><span><b>React and chat live</b>: Reactions float, chat stays in the session.</span></li>
                 </ul>
                 <div class="djam-live" id="dJamLive" aria-hidden="true">
                   <span class="jl-dot"></span>
@@ -2231,7 +2296,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
               <span class="np-pill np-pill-duo">
                 <button id="dNpLike" aria-label="Like this song" title="Like"><span class="ic"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span></button>
                 <span class="np-div" aria-hidden="true"></span>
-                <button id="dNpDislike" aria-label="Dislike — skip and remove from the queue" title="Dislike — skips and removes this song"><span class="ic"><svg viewBox="0 0 24 24"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H6.72a2 2 0 0 0-2 1.79l-1.38 9A2 2 0 0 0 5.33 15H10z"/><line x1="2" y1="15" x2="2" y2="9"/></svg></span></button>
+                <button id="dNpDislike" aria-label="Dislike, skip and remove from the queue" title="Dislike, skips and removes this song"><span class="ic"><svg viewBox="0 0 24 24"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H6.72a2 2 0 0 0-2 1.79l-1.38 9A2 2 0 0 0 5.33 15H10z"/><line x1="2" y1="15" x2="2" y2="9"/></svg></span></button>
               </span>
               <button class="np-pill" id="dCommentBtn"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span> Comment</button>
               <button class="np-pill" id="dSaveBtn"><span class="ic"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span> Save</button>
@@ -2283,14 +2348,14 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
         </div>
       </div>
     </div>
-    <p class="caption" data-i18n="caption">This is SONARA's real interface — the app's ARUS design, rebuilt for the web in both its shapes: the phone app and the desktop app. Same warm cream, same woven <b>Garis Arus</b> line, same black mini-player capsule with its big orange play button — and on desktop, the same screens open up into a rail, a poster wall and a Now Playing panel. It really plays — six royalty-free recordings by <b>Kevin MacLeod</b> of incompetech.com, free to use under a <b>Creative Commons Attribution 4.0</b> licence. Switch between Phone and Desktop above; everything you play, like or queue carries across both.</p>
+    <p class="caption" data-i18n="caption">This is SONARA's real interface, the app's ARUS design, rebuilt for the web in both its shapes: the phone app and the desktop app. Same warm cream, same woven <b>Garis Arus</b> line, same black mini-player capsule with its big orange play button, and on desktop, the same screens open up into a rail, a poster wall and a Now Playing panel. It really plays, six royalty-free recordings by <b>Kevin MacLeod</b> of incompetech.com, free to use under a <b>Creative Commons Attribution 4.0</b> licence. Switch between Phone and Desktop above; everything you play, like or queue carries across both.</p>
   </header>
 
   <section class="panel mint" id="features">
     <div class="sec-head rv">
       <span class="kick" data-i18n="feat_kick">Features</span>
       <h2 data-i18n="feat_h2">The essentials, <span class="it">done properly</span></h2>
-      <p data-i18n="feat_p">SONARA does one thing — playing music — and does it well. These are the parts that matter, day to day.</p>
+      <p data-i18n="feat_p">SONARA does one thing, playing music, and does it well. These are the parts that matter, day to day.</p>
     </div>
     <div class="feat-grid rv">
       <article class="poc-card poc-w3">
@@ -2315,7 +2380,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
               <div class="poc-onair">
                 <span class="fd-dot"></span>
                 <div class="fd-eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <div class="fd-meta"><span class="fd-label">On air · the demo set</span><span class="fd-track">Carefree — Kevin MacLeod</span></div>
+                <div class="fd-meta"><span class="fd-label">On air · the demo set</span><span class="fd-track">Carefree · Kevin MacLeod</span></div>
               </div>
             </div>
             <div class="mt-bottom">
@@ -2329,7 +2394,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
         <div class="poc-body">
           <span class="fic"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span></span>
           <h3 data-i18n="f1h">A catalog without walls</h3>
-          <p data-i18n="f1p">Search, Home, Explore, artists, albums, playlists and radios — playing with no account and no setup. Sign in only if you want your own library synced.</p>
+          <p data-i18n="f1p">Search, Home, Explore, artists, albums, playlists and radios, playing with no account and no setup. Sign in only if you want your own library synced.</p>
         </div>
       </article>
       <article class="poc-card poc-w1s">
@@ -2367,7 +2432,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
         <div class="poc-body">
           <span class="fic"><span class="ic"><svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></span></span>
           <h3 data-i18n="f2h">One search, one queue</h3>
-          <p data-i18n="f2p">Songs, albums, artists, playlists and podcasts arrive in one search, and everything you queue lands in a single Up Next you can reorder — or swipe away, with Undo.</p>
+          <p data-i18n="f2p">Songs, albums, artists, playlists and podcasts arrive in one search, and everything you queue lands in a single Up Next you can reorder, or swipe away, with Undo.</p>
         </div>
       </article>
       <article class="poc-card poc-w2">
@@ -2458,7 +2523,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
         <div class="poc-body">
           <span class="fic"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span></span>
           <h3 data-i18n="f4h">Synced lyrics</h3>
-          <p data-i18n="f4p">Timed lyrics light up line by line as the song is sung — and any line can become a lyric card, styled your way and ready to share.</p>
+          <p data-i18n="f4p">Timed lyrics light up line by line as the song is sung, and any line can become a lyric card, styled your way and ready to share.</p>
         </div>
       </article>
       <article class="poc-card poc-dl">
@@ -2510,7 +2575,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
         <div class="poc-body">
           <span class="fic"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span></span>
           <h3 data-i18n="f5h">Downloads &amp; your files</h3>
-          <p data-i18n="f5p">Download songs, albums and playlists to play with no network at all — and the music files already on your phone join the same library and queue.</p>
+          <p data-i18n="f5p">Download songs, albums and playlists to play with no network at all, and the music files already on your phone join the same library and queue.</p>
         </div>
       </article>
       <article class="poc-card">
@@ -2543,7 +2608,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
         <div class="poc-body">
           <span class="fic"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/><line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/><line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/><line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/></svg></span></span>
           <h3 data-i18n="f6h">Make it yours</h3>
-          <p data-i18n="f6p">Seven themes, each in light and dark, over three layouts — plus a home-screen widget, a sleep timer, crossfade and resume right where you left off.</p>
+          <p data-i18n="f6p">Seven themes, each in light and dark, over three layouts, plus a home-screen widget, a sleep timer, crossfade and resume right where you left off.</p>
         </div>
       </article>
       <article class="poc-card poc-jam">
@@ -2590,7 +2655,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
         <div class="poc-body">
           <span class="fic"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/><path d="M8.5 8.5a5 5 0 0 0 0 7"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M5.8 5.8a9 9 0 0 0 0 12.4"/><path d="M18.2 5.8a9 9 0 0 1 0 12.4"/></svg></span></span>
           <h3 data-i18n="f7h">Jamming Together</h3>
-          <p data-i18n="f7p">One code puts the same song on every phone at the same moment — friends join with a tap, add songs to the shared queue and react live, wherever they are.</p>
+          <p data-i18n="f7p">One code puts the same song on every phone at the same moment, friends join with a tap, add songs to the shared queue and react live, wherever they are.</p>
         </div>
       </article>
     </div>
@@ -2604,7 +2669,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     </div>
     <div class="jam-panel rv">
       <h2 data-i18n="jam_ph2">Listen together, <span class="it">wherever you are</span></h2>
-      <p data-i18n="jam_p1">Jamming Together puts one song on every phone at the same moment. The host starts a session and shares the code; guests join with a tap — from a link, or by typing it in — and can add songs of their own to the queue.</p>
+      <p data-i18n="jam_p1">Jamming Together puts one song on every phone at the same moment. The host starts a session and shares the code; guests join with a tap, from a link, or by typing it in, and can add songs of their own to the queue.</p>
       <p data-i18n="jam_p2">Playback position, play and pause stay in step, with reactions while you listen. No one needs to be on the same Wi-Fi, or even in the same city.</p>
       <div class="jam-code"><span id="jamCode">K7M2QX</span><button id="copyCode" type="button" data-i18n="jam_copy">Copy code</button><button id="newCode" type="button" class="ghost-btn" data-i18n="jam_new">New code</button></div>
       <p style="font-size:13px;margin-top:14px" data-i18n="jam_note">Try it: every Jam gets a fresh 6-character code, just like this one.</p>
@@ -2622,18 +2687,18 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     <div class="sec-head rv">
       <span class="kick" data-i18n="dl_kick">Get the app</span>
       <h2 data-i18n="dl_h2">Take SONARA <span class="it">with you</span></h2>
-      <p data-i18n="dl_p">Free for Android. Version 1.2, released 27 November 2026 — every build lives on the GitHub releases page.</p>
+      <p data-i18n="dl_p">Free for Android. Version 1.2, released 27 November 2026, every build lives on the GitHub releases page.</p>
     </div>
     <div class="dl-grid">
       <div class="dl-card rv">
         <span class="tag" id="sysTag" data-i18n="dl_tag">Your system</span>
         <h3><span class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span> Android</h3>
-        <p data-i18n="dl1p">One APK for Android phones. Install it, open it, and search — music plays with no account and no setup. Android may ask you to allow installing from your browser or files app; that's the standard step for any APK outside the Play Store.</p>
+        <p data-i18n="dl1p">One APK for Android phones. Install it, open it, and search, music plays with no account and no setup. Android may ask you to allow installing from your browser or files app; that's the standard step for any APK outside the Play Store.</p>
         <a class="btn btn-primary" href="https://github.com/Trumphies/sonara/releases/tag/v1.2" target="_blank" rel="noopener" data-i18n="dl1b">Get v1.2 on GitHub</a>
       </div>
       <div class="dl-card rv">
         <h3><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span> <span data-i18n="dl2h">All releases</span></h3>
-        <p data-i18n="dl2p">Every version, newest first, with its notes — v1.2 is the latest. Older builds stay available if you ever need to roll back, and the same page is where new versions land.</p>
+        <p data-i18n="dl2p">Every version, newest first, with its notes: v1.2 is the latest. Older builds stay available if you ever need to roll back, and the same page is where new versions land.</p>
         <div class="fdemo dl-days" aria-hidden="true">
           <span class="fd-dot"></span>
           <span class="fd-days-txt"><b id="dlDays">0</b>&nbsp;days since v1.2 landed</span>
@@ -2642,12 +2707,8 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
       </div>
       <div class="dl-card rv">
         <h3><span class="ic"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span> <span data-i18n="dl3h">Build from source</span></h3>
-        <p data-i18n="dl3p">SONARA's source is public. Clone the repo and build it yourself — the same code that ships in the APK, open to read end to end.</p>
+        <p data-i18n="dl3p">SONARA's source is public. Clone the repo and build it yourself, the same code that ships in the APK, open to read end to end.</p>
         <div class="cmd-row"><div class="cmd"><span>git clone https://github.com/Trumphies/sonara.git</span></div><button id="copyCmd" type="button" data-i18n="dl_copy">Copy</button></div>
-        <div class="term-lines" id="termLines" aria-hidden="true">
-          <span>Cloning into 'sonara'…</span>
-          <span>Done — the same code that ships in the APK.</span>
-        </div>
       </div>
     </div>
   </section>
@@ -2656,14 +2717,14 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     <div class="sec-head rv">
       <span class="kick">FAQ</span>
       <h2 data-i18n="faq_h2">Before you <span class="it">install</span></h2>
-      <p data-i18n="faq_p">What people ask first — answered right here, one tap per question.</p>
+      <p data-i18n="faq_p">What people ask first, answered right here, one tap per question.</p>
     </div>
     <div class="faq-grid rv">
-      <div class="faq-item"><h3 data-i18n="q1h">Is SONARA free?</h3><p data-i18n="q1p">Yes. SONARA is free to use, and its source is public on GitHub — the SONARA repository under Trumphies — so anyone can read how it works or build it themselves.</p></div>
+      <div class="faq-item"><h3 data-i18n="q1h">Is SONARA free?</h3><p data-i18n="q1p">Yes. SONARA is free to use, and its source is public on GitHub, the SONARA repository under Trumphies, so anyone can read how it works or build it themselves.</p></div>
       <div class="faq-item"><h3 data-i18n="q2h">Do I need an account?</h3><p data-i18n="q2p">No. Search, Home, Explore, artists, albums, playlists, podcasts and radios play with no account, and your liked songs, mixes and history stay on your phone. Sign in with Google only if you want your own playlists, likes and history synced.</p></div>
-      <div class="faq-item"><h3 data-i18n="q3h">Does SONARA have Spotify?</h3><p data-i18n="q3p">No — SONARA sticks to one catalog and does it properly: one search, one queue and one library, instead of two half-joined ones.</p></div>
+      <div class="faq-item"><h3 data-i18n="q3h">Does SONARA have Spotify?</h3><p data-i18n="q3p">No, SONARA sticks to one catalog and does it properly: one search, one queue and one library, instead of two half-joined ones.</p></div>
       <div class="faq-item"><h3 data-i18n="q4h">Does it work offline?</h3><p data-i18n="q4p">Downloaded songs, albums, playlists and liked songs play with no network at all, and so do your local files. Streaming needs a connection, like any stream.</p></div>
-      <div class="faq-item"><h3 data-i18n="q5h">Which phones does it run on?</h3><p data-i18n="q5p">Android phones, installed from the APK on the GitHub releases page — and on Windows there is a desktop version with the same interface, which the preview above shows alongside the phone app. There is no iOS build.</p></div>
+      <div class="faq-item"><h3 data-i18n="q5h">Which phones does it run on?</h3><p data-i18n="q5p">Android phones, installed from the APK on the GitHub releases page, and on Windows there is a desktop version with the same interface, which the preview above shows alongside the phone app. There is no iOS build.</p></div>
     </div>
   </section>
 
@@ -2681,7 +2742,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
       </div>
       <div class="foot-word" aria-hidden="true">SONARA</div>
       <div class="foot-cols">
-        <p class="foot-mono" data-i18n="foot_mono">SONARA v1.2 · 27 Nov 2026<br>Android · No account needed<br>Source: github.com/Trumphies/sonara</p>
+        <p class="foot-mono" data-i18n="foot_mono">Source: github.com/Trumphies/sonara</p>
       </div>
     </div>
   </footer>
@@ -2724,7 +2785,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 
   var tracks=[
     {title:"Carefree", artist:"Kevin MacLeod", src:"audio/carefree.mp3", dur:205, grad:"linear-gradient(150deg,#F2A65A,#C14A12 55%,#5E2408)", accent:"#E86A2A"},
-    {title:"Local Forecast — Elevator", artist:"Kevin MacLeod", src:"audio/local-forecast-elevator.mp3", dur:189, grad:"linear-gradient(150deg,#8ECAE6,#1D4E63)", accent:"#4FB3CE"},
+    {title:"Local Forecast - Elevator", artist:"Kevin MacLeod", src:"audio/local-forecast-elevator.mp3", dur:189, grad:"linear-gradient(150deg,#8ECAE6,#1D4E63)", accent:"#4FB3CE"},
     {title:"Wallpaper", artist:"Kevin MacLeod", src:"audio/wallpaper.mp3", dur:220, grad:"linear-gradient(150deg,#3E7CB1,#12283F)", accent:"#5B9BD5"},
     {title:"Inspired", artist:"Kevin MacLeod", src:"audio/inspired.mp3", dur:286, grad:"linear-gradient(150deg,#B06AB3,#43234A)", accent:"#C07CC4"},
     {title:"Fluffing a Duck", artist:"Kevin MacLeod", src:"audio/fluffing-a-duck.mp3", dur:67, grad:"linear-gradient(150deg,#F2C14E,#A86E0B)", accent:"#E8B93C"},
@@ -2785,12 +2846,12 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     return function(){ return c++<3; };
   }
   function renderQueue(){
-    var goneMsg="The demo set is empty for this session — every song was disliked away. Reload the page to bring them back.";
+    var goneMsg="The demo set is empty for this session, every song was disliked away. Reload the page to bring them back.";
     var dotAlt=function(ti){ return ti%2===0; };
     var searchFilter=function(ti){ var t=tracks[ti]; return !searchQuery || (t.title+" "+t.artist).toLowerCase().indexOf(searchQuery)>-1; };
     var searchEmpty=searchQuery? "No songs match that search. Try \u201Ccarefree\u201D or \u201Cmonkeys\u201D." : goneMsg;
     var likedFilter=function(ti){ return !!likedSet[ti]; };
-    var likedEmpty="Nothing liked yet — tap the heart on a song, and it lands here.";
+    var likedEmpty="Nothing liked yet, tap the heart on a song, and it lands here.";
     fillList($("homeList"),null,goneMsg,dotAlt);
     fillList($("queueList"),null,goneMsg);
     fillList($("commList"),firstThree(),goneMsg);
@@ -2891,7 +2952,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
   function play(){
     audio.playbackRate=speed;
     var p=audio.play();
-    if(p&&p.catch) p.catch(function(){ toast("Your browser wants one more tap for sound — tap play again."); });
+    if(p&&p.catch) p.catch(function(){ toast("Your browser wants one more tap for sound, tap play again."); });
   }
   function pause(){ audio.pause(); }
   function endOfTrack(){
@@ -2906,7 +2967,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     if(audio.duration&&isFinite(audio.duration)){ tracks[idx].dur=audio.duration; $("durTime").textContent=fmt(audio.duration); var dd=$("dDur"); if(dd) dd.textContent=fmt(audio.duration); renderQueue(); }
     drawProgress();
   });
-  audio.addEventListener("error",function(){ if(audio.src) toast("That recording could not load — check your connection and try again."); });
+  audio.addEventListener("error",function(){ if(audio.src) toast("That recording could not load, check your connection and try again."); });
   setInterval(function(){ if(playing) drawProgress(); },300);
 
   $("playBtn").addEventListener("click",function(){ playing?pause():play(); });
@@ -2928,10 +2989,10 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
       var rest=order.filter(function(x){return x!==idx});
       for(var i=rest.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var tmp=rest[i]; rest[i]=rest[j]; rest[j]=tmp; }
       order=[idx].concat(rest);
-      toast("Shuffle on — Up Next is in a new order.");
+      toast("Shuffle on, Up Next is in a new order.");
     } else {
       order=originalOrder.filter(function(x){return !!tracks[x]});
-      toast("Shuffle off — Up Next is back in album order.");
+      toast("Shuffle off, Up Next is back in album order.");
     }
     renderQueue();
   });
@@ -2943,7 +3004,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     var label=repeatMode===0?"off":(repeatMode===1?"all":"one");
     this.setAttribute("aria-label","Repeat: "+label);
     this.title="Repeat: "+label;
-    toast("Repeat "+label+(repeatMode===2?" — this song loops.":repeatMode===1?" — the queue loops.":"."));
+    toast("Repeat "+label+(repeatMode===2?", this song loops.":repeatMode===1?", the queue loops.":"."));
   });
   function toggleLike(){
     likedSet[idx]=!likedSet[idx];
@@ -2958,7 +3019,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     tracks[idx]=null;
     order=order.filter(function(x){return x!==idx});
     likedSet[idx]=false;
-    toast("Disliked \u201C"+gone.title+"\u201D — skipped, and out of this session's queue.");
+    toast("Disliked \u201C"+gone.title+"\u201D, skipped, and out of this session's queue.");
     if(!order.length){ pause(); audio.removeAttribute("src"); renderQueue(); syncLike(); return; }
     var next=order[Math.min(pos,order.length-1)];
     load(next,true);
@@ -3053,11 +3114,11 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     dna2.addEventListener("click",function(){ playing?pause():play(); });
     dna2.addEventListener("keydown",function(e){ if(e.key===" "||e.key==="Enter"){ e.preventDefault(); playing?pause():play(); } });
   }
-  $("bellBtn").addEventListener("click",function(){ toast("Settings live in the app — themes, Jamming Together and sign-in included."); });
-  $("tgVideo").addEventListener("click",function(){ toast("Video mode plays in the app — this web demo is audio only."); });
+  $("bellBtn").addEventListener("click",function(){ toast("Settings live in the app, themes, Jamming Together and sign-in included."); });
+  $("tgVideo").addEventListener("click",function(){ toast("Video mode plays in the app, this web demo is audio only."); });
   $("npDots").addEventListener("click",function(){ toast("In the app: Play next, Save to playlist, Share, Download and more."); });
   $("commentBtn").addEventListener("click",function(){ toast("Comments open in the app."); });
-  $("saveBtn").addEventListener("click",function(){ toast("Playlists live in the app — this demo keeps nothing between visits."); });
+  $("saveBtn").addEventListener("click",function(){ toast("Playlists live in the app, this demo keeps nothing between visits."); });
 
   $("jamBtn").addEventListener("click",function(){ switchScreen("jam"); });
   $("jamBack").addEventListener("click",function(){ switchScreen("home"); });
@@ -3069,7 +3130,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
       p.addEventListener("click",function(){
         row.querySelectorAll(".f-pill").forEach(function(x){ x.classList.remove("on"); });
         p.classList.add("on");
-        if(p.textContent.trim()!=="All") toast("Mood mixes live in the app — this demo plays its full set of six.");
+        if(p.textContent.trim()!=="All") toast("Mood mixes live in the app, this demo plays its full set of six.");
       });
     });
   });
@@ -3085,15 +3146,15 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
   var clearBtn=$("clearRecent");
   if(clearBtn) clearBtn.addEventListener("click",function(){
     var rc=$("recentChips"); if(rc) rc.innerHTML="";
-    toast("Recent searches cleared — in this demo only.");
+    toast("Recent searches cleared, in this demo only.");
   });
   document.querySelectorAll(".app-only").forEach(function(b){
-    b.addEventListener("click",function(){ toast("Playlists live in the app — this demo keeps nothing between visits."); });
+    b.addEventListener("click",function(){ toast("Playlists live in the app, this demo keeps nothing between visits."); });
   });
-  function jamStartToast(){ toast("Jamming Together runs in the app — this web demo can't host a live session."); }
+  function jamStartToast(){ toast("Jamming Together runs in the app, this web demo can't host a live session."); }
   function jamJoinToast(input){
     var v=(input.value||"").trim();
-    if(v.length>=4) toast("That code would join a Jam in the app — live sessions need the app.");
+    if(v.length>=4) toast("That code would join a Jam in the app, live sessions need the app.");
     else toast("Enter the 6-character code from your host first.");
   }
   $("jamStart").addEventListener("click",jamStartToast);
@@ -3111,11 +3172,11 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     b.addEventListener("click",function(){ switchDesk(b.getAttribute("data-dgoto")); });
   });
   var dJamBtn=$("dJamBtn"); if(dJamBtn) dJamBtn.addEventListener("click",function(){ switchDesk("jam"); });
-  var dGear=$("dGearBtn"); if(dGear) dGear.addEventListener("click",function(){ toast("Settings live in the app — themes, Jamming Together and sign-in included."); });
+  var dGear=$("dGearBtn"); if(dGear) dGear.addEventListener("click",function(){ toast("Settings live in the app, themes, Jamming Together and sign-in included."); });
   var dJamStart=$("dJamStart"); if(dJamStart) dJamStart.addEventListener("click",jamStartToast);
   var dJamJoin=$("dJamJoin"); if(dJamJoin) dJamJoin.addEventListener("click",function(){ jamJoinToast($("dJamInput")); });
   var dCom=$("dCommentBtn"); if(dCom) dCom.addEventListener("click",function(){ toast("Comments open in the app."); });
-  var dSav=$("dSaveBtn"); if(dSav) dSav.addEventListener("click",function(){ toast("Playlists live in the app — this demo keeps nothing between visits."); });
+  var dSav=$("dSaveBtn"); if(dSav) dSav.addEventListener("click",function(){ toast("Playlists live in the app, this demo keeps nothing between visits."); });
   function setDevice(desk){
     $("player").style.display=desk?"none":"";
     $("deskPlayer").hidden=!desk;
@@ -3136,7 +3197,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
   }
   $("copyCode").addEventListener("click",function(){
     var btn=this;
-    copyText($("jamCode").textContent,function(){ var id=window.__sonaraLang&&window.__sonaraLang()==="id"; btn.textContent=id?"Tersalin ✓":"Copied ✓"; toast("Jam code copied — send it to your friends."); setTimeout(function(){ btn.textContent=id?"Salin kode":"Copy code"; },1800); });
+    copyText($("jamCode").textContent,function(){ var id=window.__sonaraLang&&window.__sonaraLang()==="id"; btn.textContent=id?"Tersalin ✓":"Copied ✓"; toast("Jam code copied, send it to your friends."); setTimeout(function(){ btn.textContent=id?"Salin kode":"Copy code"; },1800); });
   });
   $("newCode").addEventListener("click",function(){
     var chars="ABCDEFGHJKMNPQRSTUVWXYZ23456789", out="";
@@ -3235,90 +3296,90 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 
   var I18N={
     en:{
-      title:"SONARA — All your music, flowing in one place",
+      title:"SONARA: All your music, flowing in one place",
       nav_features:"Features", nav_download:"Download", nav_getapp:"Get the app", tab_player:"Player",
-      hero_badge:'<span class="dot-live">NEW</span> SONARA 1.2 — Jamming Together has arrived',
+      hero_badge:'<span class="dot-live">NEW</span> SONARA 1.2: Jamming Together',
       hero_h1:'All your music,<br><span class="it">flowing</span> in one place.',
-      hero_lede:"One search, one queue, one library — synced lyrics, podcasts, downloads and listening together with friends, wrapped in a free Android player you can theme your own way.",
+      hero_lede:"One search, one queue, one library: synced lyrics, podcasts, downloads and listening together with friends, wrapped in a free Android player you can theme your own way.",
       hero_dl:"Download for Android", hero_star:"Star on GitHub",
       stat1:"<b>v1.2</b> · latest release", stat2:"Out <b>27 Nov 2026</b>", stat3:"<b>Android</b>",
       hero_note:"Optional Google sign-in syncs your playlists, likes &amp; history. Signed out, everything still works.",
       demo_phone:"Phone",
-      caption:"This is SONARA's real interface — the app's ARUS design, rebuilt for the web in both its shapes: the phone app and the desktop app. Same warm cream, same woven <b>Garis Arus</b> line, same black mini-player capsule with its big orange play button — and on desktop, the same screens open up into a rail, a poster wall and a Now Playing panel. It really plays — six royalty-free recordings by <b>Kevin MacLeod</b> of incompetech.com, free to use under a <b>Creative Commons Attribution 4.0</b> licence. Switch between Phone and Desktop above; everything you play, like or queue carries across both.",
+      caption:"This is SONARA's real interface, the app's ARUS design, rebuilt for the web in both its shapes: the phone app and the desktop app. Same warm cream, same woven <b>Garis Arus</b> line, same black mini-player capsule with its big orange play button, and on desktop, the same screens open up into a rail, a poster wall and a Now Playing panel. It really plays, six royalty-free recordings by <b>Kevin MacLeod</b> of incompetech.com, free to use under a <b>Creative Commons Attribution 4.0</b> licence. Switch between Phone and Desktop above; everything you play, like or queue carries across both.",
       feat_kick:"Features", feat_h2:'The essentials, <span class="it">done properly</span>',
-      feat_p:"SONARA does one thing — playing music — and does it well. These are the parts that matter, day to day.",
-      f1h:"A catalog without walls", f1p:"Search, Home, Explore, artists, albums, playlists and radios — playing with no account and no setup. Sign in only if you want your own library synced.",
-      f2h:"One search, one queue", f2p:"Songs, albums, artists, playlists and podcasts arrive in one search, and everything you queue lands in a single Up Next you can reorder — or swipe away, with Undo.",
+      feat_p:"SONARA does one thing, playing music, and does it well. These are the parts that matter, day to day.",
+      f1h:"A catalog without walls", f1p:"Search, Home, Explore, artists, albums, playlists and radios, playing with no account and no setup. Sign in only if you want your own library synced.",
+      f2h:"One search, one queue", f2p:"Songs, albums, artists, playlists and podcasts arrive in one search, and everything you queue lands in a single Up Next you can reorder, or swipe away, with Undo.",
       f3h:"Your library, synced", f3p:"Your playlists, liked songs and history live on your phone first. Sign in with Google and they sync quietly in the background; signed out, everything still works.",
-      f4h:"Synced lyrics", f4p:"Timed lyrics light up line by line as the song is sung — and any line can become a lyric card, styled your way and ready to share.",
-      f5h:"Downloads &amp; your files", f5p:"Download songs, albums and playlists to play with no network at all — and the music files already on your phone join the same library and queue.",
-      f6h:"Make it yours", f6p:"Seven themes, each in light and dark, over three layouts — plus a home-screen widget, a sleep timer, crossfade and resume right where you left off.",
-      f7h:"Jamming Together", f7p:"One code puts the same song on every phone at the same moment — friends join with a tap, add songs to the shared queue and react live, wherever they are.",
+      f4h:"Synced lyrics", f4p:"Timed lyrics light up line by line as the song is sung, and any line can become a lyric card, styled your way and ready to share.",
+      f5h:"Downloads &amp; your files", f5p:"Download songs, albums and playlists to play with no network at all, and the music files already on your phone join the same library and queue.",
+      f6h:"Make it yours", f6p:"Seven themes, each in light and dark, over three layouts, plus a home-screen widget, a sleep timer, crossfade and resume right where you left off.",
+      f7h:"Jamming Together", f7p:"One code puts the same song on every phone at the same moment, friends join with a tap, add songs to the shared queue and react live, wherever they are.",
       pg_layout_poster:"Poster", pg_layout_list:"List", pg_layout_grid:"Grid", pg_light:"Light", pg_dark:"Dark",
       jam_h2:'Same song, <span class="it">every phone</span>', jam_p:"One code, and the distance disappears.",
       jam_ph2:'Listen together, <span class="it">wherever you are</span>',
-      jam_p1:"Jamming Together puts one song on every phone at the same moment. The host starts a session and shares the code; guests join with a tap — from a link, or by typing it in — and can add songs of their own to the queue.",
+      jam_p1:"Jamming Together puts one song on every phone at the same moment. The host starts a session and shares the code; guests join with a tap, from a link, or by typing it in, and can add songs of their own to the queue.",
       jam_p2:"Playback position, play and pause stay in step, with reactions while you listen. No one needs to be on the same Wi-Fi, or even in the same city.",
       jam_copy:"Copy code", jam_new:"New code", jam_note:"Try it: every Jam gets a fresh 6-character code, just like this one.", jam_live:"Live demo session",
       dl_kick:"Get the app", dl_h2:'Take SONARA <span class="it">with you</span>',
-      dl_p:"Free for Android. Version 1.2, released 27 November 2026 — every build lives on the GitHub releases page.",
+      dl_p:"Free for Android. Version 1.2, released 27 November 2026, every build lives on the GitHub releases page.",
       dl_tag:"Your system",
-      dl1p:"One APK for Android phones. Install it, open it, and search — music plays with no account and no setup. Android may ask you to allow installing from your browser or files app; that's the standard step for any APK outside the Play Store.",
+      dl1p:"One APK for Android phones. Install it, open it, and search, music plays with no account and no setup. Android may ask you to allow installing from your browser or files app; that's the standard step for any APK outside the Play Store.",
       dl1b:"Get v1.2 on GitHub", dl2h:"All releases",
-      dl2p:"Every version, newest first, with its notes — v1.2 is the latest. Older builds stay available if you ever need to roll back, and the same page is where new versions land.",
+      dl2p:"Every version, newest first, with its notes: v1.2 is the latest. Older builds stay available if you ever need to roll back, and the same page is where new versions land.",
       dl2b:"Browse all releases", dl3h:"Build from source",
-      dl3p:"SONARA's source is public. Clone the repo and build it yourself — the same code that ships in the APK, open to read end to end.",
+      dl3p:"SONARA's source is public. Clone the repo and build it yourself, the same code that ships in the APK, open to read end to end.",
       dl_copy:"Copy",
-      faq_h2:'Before you <span class="it">install</span>', faq_p:"What people ask first — answered right here, one tap per question.",
-      q1h:"Is SONARA free?", q1p:"Yes. SONARA is free to use, and its source is public on GitHub — the SONARA repository under Trumphies — so anyone can read how it works or build it themselves.",
+      faq_h2:'Before you <span class="it">install</span>', faq_p:"What people ask first, answered right here, one tap per question.",
+      q1h:"Is SONARA free?", q1p:"Yes. SONARA is free to use, and its source is public on GitHub, the SONARA repository under Trumphies, so anyone can read how it works or build it themselves.",
       q2h:"Do I need an account?", q2p:"No. Search, Home, Explore, artists, albums, playlists, podcasts and radios play with no account, and your liked songs, mixes and history stay on your phone. Sign in with Google only if you want your own playlists, likes and history synced.",
-      q3h:"Does SONARA have Spotify?", q3p:"No — SONARA sticks to one catalog and does it properly: one search, one queue and one library, instead of two half-joined ones.",
+      q3h:"Does SONARA have Spotify?", q3p:"No, SONARA sticks to one catalog and does it properly: one search, one queue and one library, instead of two half-joined ones.",
       q4h:"Does it work offline?", q4p:"Downloaded songs, albums, playlists and liked songs play with no network at all, and so do your local files. Streaming needs a connection, like any stream.",
-      q5h:"Which phones does it run on?", q5p:"Android phones, installed from the APK on the GitHub releases page — and on Windows there is a desktop version with the same interface, which the preview above shows alongside the phone app. There is no iOS build.",
-      foot_mono:"SONARA v1.2 · 27 Nov 2026<br>Android · No account needed<br>Source: github.com/Trumphies/sonara"
+      q5h:"Which phones does it run on?", q5p:"Android phones, installed from the APK on the GitHub releases page, and on Windows there is a desktop version with the same interface, which the preview above shows alongside the phone app. There is no iOS build.",
+      foot_mono:"Source: github.com/Trumphies/sonara"
     },
     id:{
-      title:"SONARA — Semua musikmu, mengalir di satu tempat",
+      title:"SONARA: Semua musikmu, mengalir di satu tempat",
       nav_features:"Fitur", nav_download:"Unduh", nav_getapp:"Dapatkan app", tab_player:"Pemutar",
-      hero_badge:'<span class="dot-live">BARU</span> SONARA 1.2 — Jamming Together telah tiba',
+      hero_badge:'<span class="dot-live">BARU</span> SONARA 1.2: Jamming Together',
       hero_h1:'Semua musikmu,<br><span class="it">mengalir</span> di satu tempat.',
-      hero_lede:"Satu pencarian, satu antrean, satu perpustakaan — lirik tersinkron, podcast, unduhan, dan dengar bareng teman, dibungkus pemutar Android gratis yang temanya bisa kamu atur sendiri.",
+      hero_lede:"Satu pencarian, satu antrean, satu perpustakaan: lirik tersinkron, podcast, unduhan, dan dengar bareng teman, dibungkus pemutar Android gratis yang temanya bisa kamu atur sendiri.",
       hero_dl:"Unduh untuk Android", hero_star:"Beri bintang di GitHub",
       stat1:"<b>v1.2</b> · rilis terbaru", stat2:"Rilis <b>27 Nov 2026</b>", stat3:"<b>Android</b>",
       hero_note:"Login Google opsional menyinkronkan playlist, lagu disukai &amp; riwayatmu. Tanpa login pun, semuanya tetap jalan.",
       demo_phone:"Ponsel",
-      caption:"Ini antarmuka asli SONARA — desain ARUS dari app-nya, dibangun ulang untuk web dalam dua bentuknya: app ponsel dan app desktop. Krem hangat yang sama, garis tenun <b>Garis Arus</b> yang sama, kapsul mini-player hitam yang sama dengan tombol play oranye besarnya — dan di desktop, layar yang sama terbuka jadi rail, dinding poster, dan panel Now Playing. Ini beneran bisa diputar — enam rekaman bebas royalti karya <b>Kevin MacLeod</b> dari incompetech.com, gratis dipakai di bawah lisensi <b>Creative Commons Attribution 4.0</b>. Ganti-ganti antara Ponsel dan Desktop di atas; semua yang kamu putar, sukai, atau antrekan terbawa ke keduanya.",
+      caption:"Ini antarmuka asli SONARA, desain ARUS dari app-nya, dibangun ulang untuk web dalam dua bentuknya: app ponsel dan app desktop. Krem hangat yang sama, garis tenun <b>Garis Arus</b> yang sama, kapsul mini-player hitam yang sama dengan tombol play oranye besarnya, dan di desktop, layar yang sama terbuka jadi rail, dinding poster, dan panel Now Playing. Ini beneran bisa diputar, enam rekaman bebas royalti karya <b>Kevin MacLeod</b> dari incompetech.com, gratis dipakai di bawah lisensi <b>Creative Commons Attribution 4.0</b>. Ganti-ganti antara Ponsel dan Desktop di atas; semua yang kamu putar, sukai, atau antrekan terbawa ke keduanya.",
       feat_kick:"Fitur", feat_h2:'Yang esensial, <span class="it">dikerjakan dengan benar</span>',
-      feat_p:"SONARA melakukan satu hal — memutar musik — dan melakukannya dengan baik. Ini bagian-bagian yang paling penting, sehari-hari.",
-      f1h:"Katalog tanpa dinding", f1p:"Pencarian, Beranda, Jelajah, artis, album, playlist, dan radio — bisa diputar tanpa akun dan tanpa ribet. Login hanya kalau kamu mau perpustakaanmu tersinkron.",
-      f2h:"Satu pencarian, satu antrean", f2p:"Lagu, album, artis, playlist, dan podcast tiba dalam satu pencarian, dan semua yang kamu antrekan masuk ke satu Up Next yang bisa diurut ulang — atau digeser pergi, dengan Urungkan.",
+      feat_p:"SONARA melakukan satu hal, memutar musik, dan melakukannya dengan baik. Ini bagian-bagian yang paling penting, sehari-hari.",
+      f1h:"Katalog tanpa dinding", f1p:"Pencarian, Beranda, Jelajah, artis, album, playlist, dan radio, bisa diputar tanpa akun dan tanpa ribet. Login hanya kalau kamu mau perpustakaanmu tersinkron.",
+      f2h:"Satu pencarian, satu antrean", f2p:"Lagu, album, artis, playlist, dan podcast tiba dalam satu pencarian, dan semua yang kamu antrekan masuk ke satu Up Next yang bisa diurut ulang, atau digeser pergi, dengan Urungkan.",
       f3h:"Perpustakaanmu, tersinkron", f3p:"Playlist, lagu disukai, dan riwayatmu tinggal di HP-mu dulu. Login dengan Google dan semuanya tersinkron diam-diam di latar belakang; tanpa login, semuanya tetap jalan.",
-      f4h:"Lirik tersinkron", f4p:"Lirik berwaktu menyala baris demi baris mengikuti lagu — dan baris mana pun bisa jadi kartu lirik, bergaya caramu dan siap dibagikan.",
-      f5h:"Unduhan &amp; file-mu", f5p:"Unduh lagu, album, dan playlist untuk diputar tanpa jaringan sama sekali — dan file musik yang sudah ada di HP-mu bergabung ke perpustakaan dan antrean yang sama.",
-      f6h:"Jadikan milikmu", f6p:"Tujuh tema, masing-masing terang dan gelap, di atas tiga layout — plus widget layar utama, timer tidur, crossfade, dan lanjut tepat dari posisi terakhir.",
-      f7h:"Jamming Together", f7p:"Satu kode memutar lagu yang sama di semua HP pada saat yang bersamaan — teman bergabung dengan satu ketukan, menambahkan lagu ke antrean bersama, dan bereaksi secara langsung, di mana pun mereka berada.",
+      f4h:"Lirik tersinkron", f4p:"Lirik berwaktu menyala baris demi baris mengikuti lagu, dan baris mana pun bisa jadi kartu lirik, bergaya caramu dan siap dibagikan.",
+      f5h:"Unduhan &amp; file-mu", f5p:"Unduh lagu, album, dan playlist untuk diputar tanpa jaringan sama sekali, dan file musik yang sudah ada di HP-mu bergabung ke perpustakaan dan antrean yang sama.",
+      f6h:"Jadikan milikmu", f6p:"Tujuh tema, masing-masing terang dan gelap, di atas tiga layout, plus widget layar utama, timer tidur, crossfade, dan lanjut tepat dari posisi terakhir.",
+      f7h:"Jamming Together", f7p:"Satu kode memutar lagu yang sama di semua HP pada saat yang bersamaan, teman bergabung dengan satu ketukan, menambahkan lagu ke antrean bersama, dan bereaksi secara langsung, di mana pun mereka berada.",
       pg_layout_poster:"Poster", pg_layout_list:"Daftar", pg_layout_grid:"Grid", pg_light:"Terang", pg_dark:"Gelap",
       jam_h2:'Lagu yang sama, <span class="it">di semua HP</span>', jam_p:"Satu kode, dan jarak pun hilang.",
       jam_ph2:'Dengar bersama, <span class="it">di mana pun kamu</span>',
-      jam_p1:"Jamming Together memutar satu lagu di setiap HP pada saat yang sama. Host memulai sesi dan membagikan kodenya; tamu bergabung dengan satu ketukan — dari link, atau dengan mengetiknya — dan bisa menambahkan lagu mereka sendiri ke antrean.",
+      jam_p1:"Jamming Together memutar satu lagu di setiap HP pada saat yang sama. Host memulai sesi dan membagikan kodenya; tamu bergabung dengan satu ketukan, dari link, atau dengan mengetiknya, dan bisa menambahkan lagu mereka sendiri ke antrean.",
       jam_p2:"Posisi putar, play, dan pause tetap selaras, lengkap dengan reaksi selama mendengarkan. Tidak ada yang harus berada di Wi-Fi yang sama, atau bahkan kota yang sama.",
       jam_copy:"Salin kode", jam_new:"Kode baru", jam_note:"Coba saja: setiap Jam dapat kode 6 karakter yang baru, persis seperti ini.", jam_live:"Sesi demo langsung",
       dl_kick:"Dapatkan aplikasinya", dl_h2:'Bawa SONARA <span class="it">bersamamu</span>',
-      dl_p:"Gratis untuk Android. Versi 1.2, dirilis 27 November 2026 — setiap build ada di halaman rilis GitHub.",
+      dl_p:"Gratis untuk Android. Versi 1.2, dirilis 27 November 2026, setiap build ada di halaman rilis GitHub.",
       dl_tag:"Sistem kamu",
-      dl1p:"Satu APK untuk HP Android. Pasang, buka, lalu cari — musik diputar tanpa akun dan tanpa pengaturan. Android mungkin memintamu mengizinkan pemasangan dari browser atau aplikasi file; itu langkah standar untuk APK apa pun di luar Play Store.",
+      dl1p:"Satu APK untuk HP Android. Pasang, buka, lalu cari, musik diputar tanpa akun dan tanpa pengaturan. Android mungkin memintamu mengizinkan pemasangan dari browser atau aplikasi file; itu langkah standar untuk APK apa pun di luar Play Store.",
       dl1b:"Dapatkan v1.2 di GitHub", dl2h:"Semua rilis",
-      dl2p:"Setiap versi, dari yang terbaru, lengkap dengan catatannya — v1.2 yang paling baru. Build lama tetap tersedia kalau kamu perlu kembali, dan halaman yang sama jadi tempat versi baru mendarat.",
+      dl2p:"Setiap versi, dari yang terbaru, lengkap dengan catatannya: v1.2 yang paling baru. Build lama tetap tersedia kalau kamu perlu kembali, dan halaman yang sama jadi tempat versi baru mendarat.",
       dl2b:"Lihat semua rilis", dl3h:"Build dari sumber",
-      dl3p:"Kode sumber SONARA terbuka. Clone repo-nya dan build sendiri — kode yang sama dengan yang dikirim di APK, terbuka untuk dibaca dari ujung ke ujung.",
+      dl3p:"Kode sumber SONARA terbuka. Clone repo-nya dan build sendiri, kode yang sama dengan yang dikirim di APK, terbuka untuk dibaca dari ujung ke ujung.",
       dl_copy:"Salin",
-      faq_h2:'Sebelum kamu <span class="it">memasang</span>', faq_p:"Yang paling sering ditanyakan pertama — dijawab di sini, satu ketukan per pertanyaan.",
-      q1h:"Apakah SONARA gratis?", q1p:"Ya. SONARA gratis dipakai, dan kode sumbernya terbuka di GitHub — repositori SONARA di bawah Trumphies — jadi siapa pun bisa membaca cara kerjanya atau build sendiri.",
+      faq_h2:'Sebelum kamu <span class="it">memasang</span>', faq_p:"Yang paling sering ditanyakan pertama, dijawab di sini, satu ketukan per pertanyaan.",
+      q1h:"Apakah SONARA gratis?", q1p:"Ya. SONARA gratis dipakai, dan kode sumbernya terbuka di GitHub, repositori SONARA di bawah Trumphies, jadi siapa pun bisa membaca cara kerjanya atau build sendiri.",
       q2h:"Apakah saya perlu akun?", q2p:"Tidak. Pencarian, Beranda, Jelajah, artis, album, playlist, podcast, dan radio bisa diputar tanpa akun, dan lagu disukai, mix, dan riwayatmu tetap di HP-mu. Login dengan Google hanya kalau kamu mau playlist, lagu disukai, dan riwayatmu tersinkron.",
-      q3h:"Apakah SONARA punya Spotify?", q3p:"Tidak — SONARA setia pada satu katalog dan mengerjakannya dengan benar: satu pencarian, satu antrean, dan satu perpustakaan, bukan dua yang disambung setengah-setengah.",
+      q3h:"Apakah SONARA punya Spotify?", q3p:"Tidak, SONARA setia pada satu katalog dan mengerjakannya dengan benar: satu pencarian, satu antrean, dan satu perpustakaan, bukan dua yang disambung setengah-setengah.",
       q4h:"Apakah bisa offline?", q4p:"Lagu, album, playlist, dan lagu disukai yang sudah diunduh bisa diputar tanpa jaringan sama sekali, begitu juga file lokalmu. Streaming butuh koneksi, seperti streaming pada umumnya.",
-      q5h:"Bisa jalan di HP apa saja?", q5p:"HP Android, dipasang dari APK di halaman rilis GitHub — dan di Windows ada versi desktop dengan antarmuka yang sama, yang ditampilkan pratinjau di atas berdampingan dengan app ponselnya. Tidak ada build iOS.",
-      foot_mono:"SONARA v1.2 · 27 Nov 2026<br>Android · Tanpa akun<br>Sumber: github.com/Trumphies/sonara"
+      q5h:"Bisa jalan di HP apa saja?", q5p:"HP Android, dipasang dari APK di halaman rilis GitHub, dan di Windows ada versi desktop dengan antarmuka yang sama, yang ditampilkan pratinjau di atas berdampingan dengan app ponselnya. Tidak ada build iOS.",
+      foot_mono:"Sumber: github.com/Trumphies/sonara"
     }
   };
   var lang="en";
@@ -3344,7 +3405,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     current:{name:"CURRENT", dots:["#FFF9ED","#FF4E24","#E8BA0F"],
       light:{bg:"#FFF9ED",surf:"#FFFDF7",ink:"#1B1813",mut:"#8A8378",line:"#E7D3B3",acc:"#FF4E24",poster:"#E8BA0F",posterInk:"#1B1813",chrome:"#1B1813",onchrome:"#FFF9ED"},
       dark:{bg:"#1B1813",surf:"#26211A",ink:"#FFF9ED",mut:"#A89E8D",line:"#453C2E",acc:"#FF4E24",poster:"#E8BA0F",posterInk:"#1B1813",chrome:"#0E0C09",onchrome:"#FFF9ED"},
-      desc:{en:"Warm paper, burnt orange and the woven Garis Arus line — the original ARUS look, and the app's default.",id:"Kertas hangat, oranye bakar, dan garis tenun Garis Arus — tampilan ARUS asli, dan bawaan app-nya."}},
+      desc:{en:"Warm paper, burnt orange and the woven Garis Arus line, the original ARUS look, and the app's default.",id:"Kertas hangat, oranye bakar, dan garis tenun Garis Arus, tampilan ARUS asli, dan bawaan app-nya."}},
     ember:{name:"EMBER", dots:["#FDF0E2","#E8490F","#7A2E0E"],
       light:{bg:"#FDF0E2",surf:"#FFF8EE",ink:"#2A1408",mut:"#9A7B63",line:"#EFD3B8",acc:"#E8490F",poster:"#FF7A1A",posterInk:"#2A1408",chrome:"#2A1408",onchrome:"#FFF3E2"},
       dark:{bg:"#211109",surf:"#2E1A0D",ink:"#FFE9D2",mut:"#B08D6D",line:"#4A2C17",acc:"#FF7A33",poster:"#E8490F",posterInk:"#FFF3E2",chrome:"#120905",onchrome:"#FFE9D2"},
@@ -3352,15 +3413,15 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     brutal:{name:"BRUTAL", dots:["#FFFFFF","#111111","#E5484D"],
       light:{bg:"#FFFFFF",surf:"#FFFFFF",ink:"#111111",mut:"#6E6E6E",line:"#111111",acc:"#E5484D",poster:"#111111",posterInk:"#FFFFFF",chrome:"#111111",onchrome:"#FFFFFF"},
       dark:{bg:"#0A0A0A",surf:"#141414",ink:"#F5F5F5",mut:"#9A9A9A",line:"#F5F5F5",acc:"#FF5147",poster:"#F5F5F5",posterInk:"#0A0A0A",chrome:"#000000",onchrome:"#F5F5F5"},
-      desc:{en:"Black, white and one red — sharp corners, mono type, nothing decorative survives.",id:"Hitam, putih, dan satu merah — sudut tajam, huruf mono, tidak ada dekorasi yang selamat."}},
+      desc:{en:"Black, white and one red, sharp corners, mono type, nothing decorative survives.",id:"Hitam, putih, dan satu merah, sudut tajam, huruf mono, tidak ada dekorasi yang selamat."}},
     pulse:{name:"PULSE", dots:["#101018","#FF2E63","#4FB3CE"],
       light:{bg:"#F4F4F8",surf:"#FFFFFF",ink:"#17171F",mut:"#7C7C8C",line:"#DCDCE6",acc:"#E91E56",poster:"#FF2E63",posterInk:"#FFFFFF",chrome:"#17171F",onchrome:"#FFFFFF"},
       dark:{bg:"#101018",surf:"#1A1A26",ink:"#F4F4FA",mut:"#9A9AB0",line:"#2E2E42",acc:"#FF2E63",poster:"#FF2E63",posterInk:"#FFFFFF",chrome:"#08080E",onchrome:"#F4F4FA"},
-      desc:{en:"Club energy — hot pink, all-caps headlines and song rows rebuilt as chunky cards.",id:"Energi klub — pink menyala, judul huruf besar semua, dan baris lagu jadi kartu tebal."}},
+      desc:{en:"Club energy, hot pink, all-caps headlines and song rows rebuilt as chunky cards.",id:"Energi klub, pink menyala, judul huruf besar semua, dan baris lagu jadi kartu tebal."}},
     orbit:{name:"ORBIT", dots:["#101820","#4FB3CE","#E8BA0F"],
       light:{bg:"#EDF3F7",surf:"#FFFFFF",ink:"#12222E",mut:"#71868F",line:"#CFDEE6",acc:"#1D7FA8",poster:"#4FB3CE",posterInk:"#0E2430",chrome:"#12222E",onchrome:"#EDF7FB"},
       dark:{bg:"#101820",surf:"#182430",ink:"#EAF4F9",mut:"#8FA6B3",line:"#2A3D4C",acc:"#4FB3CE",poster:"#1D4E63",posterInk:"#EAF4F9",chrome:"#0A1016",onchrome:"#EAF4F9"},
-      desc:{en:"Deep-space blue — everything rounds out: pill-shaped rows, circular covers, a softer frame.",id:"Biru luar angkasa — semuanya membulat: baris model pil, cover lingkaran, frame lebih lembut."}},
+      desc:{en:"Deep-space blue, everything rounds out: pill-shaped rows, circular covers, a softer frame.",id:"Biru luar angkasa, semuanya membulat: baris model pil, cover lingkaran, frame lebih lembut."}},
     bazaar:{name:"BAZAAR", dots:["#FFF6D6","#177E4C","#E4572E"],
       light:{bg:"#FFF6D6",surf:"#FFFBEB",ink:"#221D0E",mut:"#94865C",line:"#EBD894",acc:"#177E4C",poster:"#E4572E",posterInk:"#FFF6D6",chrome:"#221D0E",onchrome:"#FFF6D6"},
       dark:{bg:"#201A0C",surf:"#2C2413",ink:"#FFF3CF",mut:"#B3A276",line:"#4C4020",acc:"#3FBF7F",poster:"#E4572E",posterInk:"#FFF6D6",chrome:"#120E05",onchrome:"#FFF3CF"},
@@ -3368,7 +3429,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     hush:{name:"HUSH", dots:["#F2F0EB","#5A6B5D","#D8D2C4"],
       light:{bg:"#F2F0EB",surf:"#FAF8F3",ink:"#2C2F2B",mut:"#97998F",line:"#DFDCD2",acc:"#5A6B5D",poster:"#D8D2C4",posterInk:"#2C2F2B",chrome:"#2C2F2B",onchrome:"#F2F0EB"},
       dark:{bg:"#1E201D",surf:"#282A26",ink:"#ECEEE8",mut:"#9BA096",line:"#3A3D37",acc:"#9DB4A2",poster:"#454A42",posterInk:"#ECEEE8",chrome:"#131412",onchrome:"#ECEEE8"},
-      desc:{en:"Nearly silent — the poster card, shadows and chrome all flatten away; just type and hairlines.",id:"Nyaris senyap — kartu poster, bayangan, dan chrome semuanya diratakan; tinggal huruf dan garis tipis."}}
+      desc:{en:"Nearly silent, the poster card, shadows and chrome all flatten away; just type and hairlines.",id:"Nyaris senyap, kartu poster, bayangan, dan chrome semuanya diratakan; tinggal huruf dan garis tipis."}}
   };
   var pgTheme="current", pgMode="light", pgLayout="poster";
 
@@ -3646,7 +3707,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
   }
 
   var cmdSpan=document.querySelector(".cmd span"), cmdBox=document.querySelector(".cmd"), termLines=document.getElementById("termLines");
-  var buildCard=termLines? termLines.closest(".dl-card") : null;
+  var buildCard=cmdBox? cmdBox.closest(".dl-card") : null;
   if(REDUCED && termLines) termLines.classList.add("show");
 
   if(REDUCED){
@@ -3720,7 +3781,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     setTimeout(function(){ h.remove(); },2700);
   }
 
-  var TITLES=["Carefree","Local Forecast — Elevator","Wallpaper","Inspired","Fluffing a Duck","Monkeys Spinning Monkeys"];
+  var TITLES=["Carefree","Local Forecast - Elevator","Wallpaper","Inspired","Fluffing a Duck","Monkeys Spinning Monkeys"];
 
   var THEME_SEQ=[
     ["current","CURRENT",{bg:"#FFF9ED",surf:"#FFFDF7",ink:"#1B1813",mut:"#8A8378",line:"#E7D3B3",acc:"#FF4E24",poster:"#E8BA0F",pin:"#1B1813"}],
@@ -3749,7 +3810,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
         if(el._ti!==ti){ el._ti=ti; var tr=el.querySelector(".fd-track"); tr.classList.add("swap");
           var chips=el.querySelectorAll(".poc-chips span");
           chips.forEach(function(c,ci){ c.classList.toggle("on",ci===ti%chips.length); });
-          setTimeout(function(){ tr.textContent=TITLES[ti]+" — Kevin MacLeod"; tr.classList.remove("swap"); },430); }
+          setTimeout(function(){ tr.textContent=TITLES[ti]+" · Kevin MacLeod"; tr.classList.remove("swap"); },430); }
       } else if(type==="theme"){
         var hi=Math.floor(elapsed/2100)%THEME_SEQ.length;
         if(el._hi!==hi){ el._hi=hi; var th=THEME_SEQ[hi], win=el.querySelector(".mtwin");
