@@ -284,6 +284,19 @@ main{padding-bottom:10px}
 .cmd{flex:1;display:flex;align-items:center;background:var(--panel);color:var(--on-panel);border-radius:14px;padding:12px 14px;font-size:12.5px;overflow-x:auto;white-space:nowrap;font-weight:600;min-width:0}
 .cmd-row button{background:var(--accent);color:#FFF3DF;border:none;border-radius:999px;padding:8px 16px;font-weight:700;font-size:12.5px;font-family:var(--font);flex:none;min-height:40px}
 
+.cl-list{display:flex;flex-direction:column;gap:16px;text-align:left;max-width:880px;margin:0 auto}
+.cl-item{background:var(--card);border:1px solid var(--card-line);border-radius:24px;padding:24px 26px;display:grid;grid-template-columns:148px 1fr;gap:6px 26px}
+.cl-meta{display:flex;flex-direction:column;gap:7px;align-items:flex-start}
+.cl-ver{font-size:23px;font-weight:800;letter-spacing:-.025em;line-height:1.1}
+.cl-date{font-size:12px;font-weight:700;color:var(--ink-3);text-transform:uppercase;letter-spacing:.07em}
+.cl-latest{background:var(--accent);color:#FFF6EA;font-size:11px;font-weight:800;border-radius:999px;padding:4px 11px;letter-spacing:.06em;text-transform:uppercase}
+.cl-item h3{font-size:19px;margin:0 0 8px;font-weight:800;letter-spacing:-.02em;line-height:1.25}
+.cl-item ul{margin:0;padding-left:18px;color:var(--ink-2);font-size:14.5px;line-height:1.65}
+.cl-item li{margin:5px 0}
+.cl-item li b{color:var(--ink)}
+.cl-more{text-align:center;margin-top:22px}
+@media(max-width:620px){.cl-item{grid-template-columns:1fr;padding:20px}.cl-meta{flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px}}
+
 .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:left;align-items:start}
 @media(max-width:820px){.faq-grid{grid-template-columns:1fr}}
 .faq-item{background:var(--card);border:1px solid var(--card-line);border-radius:18px;padding:20px 22px}
@@ -645,8 +658,8 @@ button.lib-tile{cursor:pointer}
 .jam-points li b{font-weight:800}
 .jp-dot{width:8px;height:8px;border-radius:50%;background:var(--pacc);flex:none;margin-top:8px}
 
-.demo-switch{display:flex;gap:4px;background:var(--card);border:1px solid var(--card-line);border-radius:999px;padding:4px;width:fit-content;margin:0 auto 20px;box-shadow:var(--shadow-md);position:relative;z-index:2}
-.demo-switch button{border:none;background:transparent;padding:9px 20px;border-radius:999px;font-weight:700;font-size:14px;color:var(--ink-2);display:inline-flex;gap:8px;align-items:center;min-height:42px;cursor:pointer;font-family:var(--font);transition:all .18s}
+.demo-switch{display:flex;gap:4px;background:var(--card);border:1px solid var(--card-line);border-radius:999px;padding:4px;width:fit-content;margin:0 auto 20px;box-shadow:var(--shadow-md);position:relative;z-index:2;scroll-margin-bottom:190px}
+.demo-switch button{scroll-margin-bottom:190px;border:none;background:transparent;padding:9px 20px;border-radius:999px;font-weight:700;font-size:14px;color:var(--ink-2);display:inline-flex;gap:8px;align-items:center;min-height:42px;cursor:pointer;font-family:var(--font);transition:all .18s}
 .demo-switch button .ic{width:17px;height:17px}
 .demo-switch button.on{background:var(--ink);color:var(--bg)}
 
@@ -1888,6 +1901,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     <a href="#features" data-i18n="nav_features">Features</a>
     <a href="#jam" class="hide-m">Jam</a>
     <a href="#download" data-i18n="nav_download">Download</a>
+    <a href="#changelog" class="hide-m" data-i18n="nav_changelog">Changelog</a>
     <a href="#faq" class="hide-m">FAQ</a>
   </nav>
   <div class="lang-switch" role="group" aria-label="Language / Bahasa">
@@ -2687,7 +2701,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     <div class="sec-head rv">
       <span class="kick" data-i18n="dl_kick">Get the app</span>
       <h2 data-i18n="dl_h2">Take SONARA <span class="it">with you</span></h2>
-      <p data-i18n="dl_p">Free for Android. Version 1.2, released 27 November 2026, every build lives on the GitHub releases page.</p>
+      <p data-i18n="dl_p">Free for Android and Windows. Version 1.2, released 27 November 2026, every build lives on the GitHub releases page.</p>
     </div>
     <div class="dl-grid">
       <div class="dl-card rv">
@@ -2710,6 +2724,48 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
         <p data-i18n="dl3p">SONARA's source is public. Clone the repo and build it yourself, the same code that ships in the APK, open to read end to end.</p>
         <div class="cmd-row"><div class="cmd"><span>git clone https://github.com/Trumphies/sonara.git</span></div><button id="copyCmd" type="button" data-i18n="dl_copy">Copy</button></div>
       </div>
+    </div>
+  </section>
+
+  <section class="panel sun" id="changelog">
+    <div class="sec-head rv">
+      <span class="kick" data-i18n="cl_kick">Changelog</span>
+      <h2 data-i18n="cl_h2">What's new, <span class="it">release by release</span></h2>
+      <p data-i18n="cl_p">Every version, what changed and why it matters, newest first. The full history, with every build, lives on the GitHub releases page.</p>
+    </div>
+    <div class="cl-list">
+      <article class="cl-item rv">
+        <div class="cl-meta">
+          <span class="cl-ver">v1.3</span>
+          <span class="cl-latest" data-i18n="cl_latest">Latest</span>
+          <span class="cl-date" data-i18n="cl_v13_date">2 Dec 2026</span>
+        </div>
+        <div>
+          <h3 data-i18n="cl_v13_h">Back where you left off, and a smoother way back</h3>
+          <ul>
+            <li data-i18n="cl_v13_1"><b>Back remembers your search.</b> Leaving a song's detail page now returns to your search results, query and list exactly as you left them, with no reload, instead of dropping you on an empty search page. Clearing the query by hand still takes you to a fresh search, and opening a song from the mini player still returns Home.</li>
+            <li data-i18n="cl_v13_2"><b>Swipe down to the player.</b> From Lyrics, Related or Up Next, drag down and the sheet follows your finger; let go and it eases smoothly into place. A hard fling from mid-list still stops at the top first, ordinary scrolling is untouched, and synced lyrics keep following the song.</li>
+            <li data-i18n="cl_v13_3"><b>Romaji found for bilingual titles.</b> A track whose title pairs the Japanese with a translation, like "オレンジ - Orange", now finds the romaji entry stored under its short title, so the romaji shows alongside the timed lyrics.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="cl-item rv">
+        <div class="cl-meta">
+          <span class="cl-ver">v1.2</span>
+          <span class="cl-date" data-i18n="cl_v12_date">27 Nov 2026</span>
+        </div>
+        <div>
+          <h3 data-i18n="cl_v12_h">Jamming Together</h3>
+          <ul>
+            <li data-i18n="cl_v12_1"><b>Listen together, in sync.</b> One 6-character code puts the same song on every phone at the same moment; playback position, play and pause stay in step.</li>
+            <li data-i18n="cl_v12_2"><b>A queue everyone shapes.</b> Guests join with a tap, from a link, or by typing the code, add songs of their own, and vote on what plays next.</li>
+            <li data-i18n="cl_v12_3"><b>Reactions while you listen.</b> Reactions float over the session and chat stays inside it, no same Wi-Fi, or even same city, required.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+    <div class="cl-more rv">
+      <a class="btn btn-ghost" href="https://github.com/Trumphies/sonara/releases" target="_blank" rel="noopener" data-i18n="cl_more">See the full history on GitHub</a>
     </div>
   </section>
 
@@ -2736,7 +2792,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
           SONARA
         </a>
         <div class="foot-links">
-          <a href="#features" data-i18n="nav_features">Features</a><a href="#jam">Jam</a><a href="#download" data-i18n="nav_download">Download</a><a href="#faq">FAQ</a>
+          <a href="#features" data-i18n="nav_features">Features</a><a href="#jam">Jam</a><a href="#download" data-i18n="nav_download">Download</a><a href="#changelog" data-i18n="nav_changelog">Changelog</a><a href="#faq">FAQ</a>
           <a href="https://github.com/Trumphies/sonara" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </div>
@@ -3297,7 +3353,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
   var I18N={
     en:{
       title:"SONARA: All your music, flowing in one place",
-      nav_features:"Features", nav_download:"Download", nav_getapp:"Get the app", tab_player:"Player",
+      nav_features:"Features", nav_download:"Download", nav_changelog:"Changelog", nav_getapp:"Get the app", tab_player:"Player",
       hero_badge:'<span class="dot-live">NEW</span> SONARA 1.2: Jamming Together',
       hero_h1:'All your music,<br><span class="it">flowing</span> in one place.',
       hero_lede:"One search, one queue, one library: synced lyrics, podcasts, downloads and listening together with friends, wrapped in a free Android player you can theme your own way.",
@@ -3322,7 +3378,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
       jam_p2:"Playback position, play and pause stay in step, with reactions while you listen. No one needs to be on the same Wi-Fi, or even in the same city.",
       jam_copy:"Copy code", jam_new:"New code", jam_note:"Try it: every Jam gets a fresh 6-character code, just like this one.", jam_live:"Live demo session",
       dl_kick:"Get the app", dl_h2:'Take SONARA <span class="it">with you</span>',
-      dl_p:"Free for Android. Version 1.2, released 27 November 2026, every build lives on the GitHub releases page.",
+      dl_p:"Free for Android and Windows. Version 1.2, released 27 November 2026, every build lives on the GitHub releases page.",
       dl_tag:"Your system",
       dl1p:"One APK for Android phones. Install it, open it, and search, music plays with no account and no setup. Android may ask you to allow installing from your browser or files app; that's the standard step for any APK outside the Play Store.",
       dl1b:"Get v1.2 on GitHub", dl2h:"All releases",
@@ -3330,6 +3386,17 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
       dl2b:"Browse all releases", dl3h:"Build from source",
       dl3p:"SONARA's source is public. Clone the repo and build it yourself, the same code that ships in the APK, open to read end to end.",
       dl_copy:"Copy",
+      cl_kick:"Changelog", cl_h2:'What\'s new, <span class="it">release by release</span>',
+      cl_p:"Every version, what changed and why it matters, newest first. The full history, with every build, lives on the GitHub releases page.",
+      cl_latest:"Latest", cl_more:"See the full history on GitHub",
+      cl_v13_date:"2 Dec 2026", cl_v13_h:"Back where you left off, and a smoother way back",
+      cl_v13_1:"<b>Back remembers your search.</b> Leaving a song's detail page now returns to your search results, query and list exactly as you left them, with no reload, instead of dropping you on an empty search page. Clearing the query by hand still takes you to a fresh search, and opening a song from the mini player still returns Home.",
+      cl_v13_2:"<b>Swipe down to the player.</b> From Lyrics, Related or Up Next, drag down and the sheet follows your finger; let go and it eases smoothly into place. A hard fling from mid-list still stops at the top first, ordinary scrolling is untouched, and synced lyrics keep following the song.",
+      cl_v13_3:"<b>Romaji found for bilingual titles.</b> A track whose title pairs the Japanese with a translation, like \"オレンジ - Orange\", now finds the romaji entry stored under its short title, so the romaji shows alongside the timed lyrics.",
+      cl_v12_date:"27 Nov 2026", cl_v12_h:"Jamming Together",
+      cl_v12_1:"<b>Listen together, in sync.</b> One 6-character code puts the same song on every phone at the same moment; playback position, play and pause stay in step.",
+      cl_v12_2:"<b>A queue everyone shapes.</b> Guests join with a tap, from a link, or by typing the code, add songs of their own, and vote on what plays next.",
+      cl_v12_3:"<b>Reactions while you listen.</b> Reactions float over the session and chat stays inside it, no same Wi-Fi, or even same city, required.",
       faq_h2:'Before you <span class="it">install</span>', faq_p:"What people ask first, answered right here, one tap per question.",
       q1h:"Is SONARA free?", q1p:"Yes. SONARA is free to use, and its source is public on GitHub, the SONARA repository under Trumphies, so anyone can read how it works or build it themselves.",
       q2h:"Do I need an account?", q2p:"No. Search, Home, Explore, artists, albums, playlists, podcasts and radios play with no account, and your liked songs, mixes and history stay on your phone. Sign in with Google only if you want your own playlists, likes and history synced.",
@@ -3340,7 +3407,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
     },
     id:{
       title:"SONARA: Semua musikmu, mengalir di satu tempat",
-      nav_features:"Fitur", nav_download:"Unduh", nav_getapp:"Dapatkan app", tab_player:"Pemutar",
+      nav_features:"Fitur", nav_download:"Unduh", nav_changelog:"Changelog", nav_getapp:"Dapatkan app", tab_player:"Pemutar",
       hero_badge:'<span class="dot-live">BARU</span> SONARA 1.2: Jamming Together',
       hero_h1:'Semua musikmu,<br><span class="it">mengalir</span> di satu tempat.',
       hero_lede:"Satu pencarian, satu antrean, satu perpustakaan: lirik tersinkron, podcast, unduhan, dan dengar bareng teman, dibungkus pemutar Android gratis yang temanya bisa kamu atur sendiri.",
@@ -3365,7 +3432,7 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
       jam_p2:"Posisi putar, play, dan pause tetap selaras, lengkap dengan reaksi selama mendengarkan. Tidak ada yang harus berada di Wi-Fi yang sama, atau bahkan kota yang sama.",
       jam_copy:"Salin kode", jam_new:"Kode baru", jam_note:"Coba saja: setiap Jam dapat kode 6 karakter yang baru, persis seperti ini.", jam_live:"Sesi demo langsung",
       dl_kick:"Dapatkan aplikasinya", dl_h2:'Bawa SONARA <span class="it">bersamamu</span>',
-      dl_p:"Gratis untuk Android. Versi 1.2, dirilis 27 November 2026, setiap build ada di halaman rilis GitHub.",
+      dl_p:"Gratis untuk Android dan Windows. Versi 1.2, dirilis 27 November 2026, setiap build ada di halaman rilis GitHub.",
       dl_tag:"Sistem kamu",
       dl1p:"Satu APK untuk HP Android. Pasang, buka, lalu cari, musik diputar tanpa akun dan tanpa pengaturan. Android mungkin memintamu mengizinkan pemasangan dari browser atau aplikasi file; itu langkah standar untuk APK apa pun di luar Play Store.",
       dl1b:"Dapatkan v1.2 di GitHub", dl2h:"Semua rilis",
@@ -3373,6 +3440,17 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
       dl2b:"Lihat semua rilis", dl3h:"Build dari sumber",
       dl3p:"Kode sumber SONARA terbuka. Clone repo-nya dan build sendiri, kode yang sama dengan yang dikirim di APK, terbuka untuk dibaca dari ujung ke ujung.",
       dl_copy:"Salin",
+      cl_kick:"Changelog", cl_h2:'Yang baru, <span class="it">rilis demi rilis</span>',
+      cl_p:"Setiap versi, apa yang berubah dan kenapa penting, dari yang terbaru. Riwayat lengkapnya, dengan semua build, ada di halaman rilis GitHub.",
+      cl_latest:"Terbaru", cl_more:"Lihat riwayat lengkapnya di GitHub",
+      cl_v13_date:"2 Des 2026", cl_v13_h:"Kembali ke tempat terakhir, dengan jalan pulang yang lebih mulus",
+      cl_v13_1:"<b>Tombol back mengingat pencarianmu.</b> Keluar dari halaman detail lagu sekarang kembali ke hasil pencarianmu, query dan daftarnya persis seperti kamu tinggalkan, tanpa reload, bukan lagi dijatuhkan ke halaman pencarian kosong. Menghapus query manual tetap membawamu ke pencarian baru, dan membuka lagu dari mini player tetap kembali ke Beranda.",
+      cl_v13_2:"<b>Geser ke bawah untuk kembali ke player.</b> Dari Lirik, Terkait, atau Up Next, tarik ke bawah dan panelnya mengikuti jarimu; lepas, dan ia meluncur mulus ke tempatnya. Fling keras dari tengah daftar tetap berhenti di atas dulu, scroll biasa tidak berubah, dan lirik tersinkron tetap mengikuti lagu.",
+      cl_v13_3:"<b>Romaji ketemu untuk judul dwibahasa.</b> Lagu yang judulnya memasangkan bahasa Jepang dengan terjemahannya, seperti \"オレンジ - Orange\", sekarang menemukan entri romaji yang tersimpan di bawah judul pendeknya, jadi romaji-nya tampil di samping lirik berwaktunya.",
+      cl_v12_date:"27 Nov 2026", cl_v12_h:"Jamming Together",
+      cl_v12_1:"<b>Dengar bersama, selaras.</b> Satu kode 6 karakter memutar lagu yang sama di semua HP pada saat yang bersamaan; posisi putar, play, dan pause tetap selaras.",
+      cl_v12_2:"<b>Antrean yang dibentuk bersama.</b> Tamu bergabung dengan satu ketukan, dari link, atau dengan mengetik kodenya, menambahkan lagu mereka sendiri, dan memvoting lagu berikutnya.",
+      cl_v12_3:"<b>Reaksi selama mendengarkan.</b> Reaksi melayang di atas sesi dan chat tetap di dalamnya, tanpa harus satu Wi-Fi, atau bahkan satu kota.",
       faq_h2:'Sebelum kamu <span class="it">memasang</span>', faq_p:"Yang paling sering ditanyakan pertama, dijawab di sini, satu ketukan per pertanyaan.",
       q1h:"Apakah SONARA gratis?", q1p:"Ya. SONARA gratis dipakai, dan kode sumbernya terbuka di GitHub, repositori SONARA di bawah Trumphies, jadi siapa pun bisa membaca cara kerjanya atau build sendiri.",
       q2h:"Apakah saya perlu akun?", q2p:"Tidak. Pencarian, Beranda, Jelajah, artis, album, playlist, podcast, dan radio bisa diputar tanpa akun, dan lagu disukai, mix, dan riwayatmu tetap di HP-mu. Login dengan Google hanya kalau kamu mau playlist, lagu disukai, dan riwayatmu tersinkron.",
