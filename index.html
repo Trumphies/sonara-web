@@ -2103,6 +2103,151 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
   #features .poc-jamdemo .ui-orbit{width:min(34cqw,104px)}
   #features .poc-home .poc-chips span{font-size:8.5px;padding:3px 7px}
 }
+
+/* Enlarged-text headroom pass (final). The compaction above fit the 4:3
+   frames at normal text size, but with the phone's system text enlarged
+   the demo windows' text lines grow while their boxes do not, so rows
+   again spilled over their neighbours: the third Search row under the
+   Up Next block, the Downloads "Saved for offline" line over the next
+   row with its titles squeezed to "W..." beside the Saved pills, the
+   Library rows pushing the History row and its check circle past the
+   window's right edge, the Hits today poster labels clipped mid-word,
+   the lyric lines running onto the LYRIC CARD label, and the Jam
+   session status sliding under the window's own mini-player bar.
+   Below, every window's inside is re-budgeted with roughly a third of
+   the frame left as slack: shorter stacks, single-purpose rows whose
+   boxes cannot overlap (flex items that keep their own height and clip
+   inside their own box instead of painting over the next block), names
+   that wrap to a second line instead of truncating, and a smaller Jam
+   orbit so the session code and the "listening · in sync" status stay
+   fully above the bottom strip. The frames stay strict 4:3. */
+@media(max-width:620px){
+  #features .poc-demo{padding:8px}
+  #features .poc-demo .mtwin{border-radius:22px}
+  #features .poc-demo .mt-main{overflow:hidden}
+
+  /* Hits today: two neat pill rows, posters flex to whatever height is
+     left, their labels sized to fit the poster width whole. */
+  #features .poc-home .ui-eyebrow{font-size:7px}
+  #features .poc-home .mt-h{font-size:12px;line-height:1.1}
+  #features .poc-home .poc-chips{margin-top:4px;gap:4px}
+  #features .poc-home .poc-chips span{font-size:8.5px;padding:2px 7px;line-height:1.25}
+  #features .poc-home .poc-posters{margin-top:5px;gap:5px}
+  #features .poc-home .poc-poster{padding:5px 6px;border-radius:13px;overflow:hidden}
+  #features .poc-home .poc-poster b{font-size:9px;line-height:1.15}
+  #features .poc-home .poc-poster i{font-size:7px;line-height:1.15}
+  #features .poc-home .poc-onair{margin-top:5px;padding-top:5px}
+  #features .poc-home .fd-track{font-size:9px}
+
+  /* Search: the three result rows keep their own fixed height and the
+     Up Next block sits in flow below them — no row can paint over it. */
+  #features .poc-sq .mt-h{font-size:12px;line-height:1.1}
+  #features .poc-sq .poc-sq-bar{margin-top:3px;padding:3px 10px;font-size:9.5px}
+  #features .poc-sq .ui-eyebrow{margin-top:3px;font-size:7px}
+  #features .poc-sq .poc-sq-rows{flex:1 1 auto;min-height:0;justify-content:space-evenly;overflow:hidden}
+  #features .poc-sq .poc-sq-row{flex:none;padding:2px 4px;gap:8px;overflow:hidden}
+  #features .poc-sq .poc-thumb{width:21px;height:21px;border-radius:8px}
+  #features .poc-sq .poc-sq-mid b{font-size:10px;line-height:1.15}
+  #features .poc-sq .poc-sq-mid i{font-size:8px;line-height:1.15}
+  #features .poc-sq .poc-sq-d{font-size:9px}
+  #features .poc-sq .poc-sq-queue{flex:none;margin-top:1px;padding-top:4px;gap:3px}
+  #features .poc-sq .fd-label{font-size:7.5px}
+  #features .poc-sq .fd-time{font-size:9px}
+
+  /* Library: rows are full-width boxes inside the window; name, count
+     and check circle all stay on the row, nothing crosses the edge. */
+  #features .poc-sync .mt-h{font-size:12px;line-height:1.1}
+  #features .poc-sync .ui-acct{margin-top:4px;padding:4px 6px;gap:6px}
+  #features .poc-sync .ui-acct-mid b{font-size:10px;line-height:1.15}
+  #features .poc-sync .ui-acct-mid i{font-size:8px;line-height:1.15}
+  #features .poc-sync .ui-acct-pill{font-size:6.5px;padding:2px 5px}
+  #features .poc-sync .fd-srows{overflow:hidden}
+  #features .poc-sync .fd-srow{flex:none;width:100%;box-sizing:border-box;padding:2px 0;font-size:10.5px;gap:7px}
+  #features .poc-sync .poc-sync-name{flex:none;font-size:10.5px}
+  #features .poc-sync .poc-sync-count{flex:none;font-size:9px;white-space:nowrap}
+  #features .poc-sync .fd-srow .ck{margin-left:auto;width:14px;height:14px}
+  #features .poc-sync .fd-row{flex:none;align-items:center}
+  #features .poc-sync .fd-status{min-width:70px;height:15px;font-size:9.5px}
+
+  /* Synced lyrics: lyric lines live in a clipped stack of their own and
+     the lyric-card label is a fixed footer of the right column, clear
+     below the last line. */
+  #features .poc-np .mt-main{gap:9px}
+  #features .poc-np .ui-np-left{flex:0 1 34%}
+  #features .poc-np .ui-np-right{overflow:hidden}
+  #features .poc-np .poc-np-label{font-size:7.5px;margin-bottom:5px}
+  #features .poc-np .poc-song-t{font-size:11.5px;line-height:1.15}
+  #features .poc-np .poc-song-a{font-size:8.5px;line-height:1.15}
+  #features .poc-np .poc-prog{margin-top:5px;font-size:8.5px;gap:6px}
+  #features .poc-np .ui-controls{margin-top:4px}
+  #features .poc-np .ui-tabs{margin-bottom:5px;padding-bottom:4px;gap:3px 7px}
+  #features .poc-np .ui-tabs span{font-size:7px}
+  #features .poc-np .poc-lines{overflow:hidden;gap:2px}
+  #features .poc-np .poc-line{font-size:8.5px;line-height:1.2}
+  #features .poc-np .ui-lyrcard{flex:none;margin-top:5px;padding-top:5px;border-top:1px solid var(--mwl);font-size:7.5px}
+
+  /* Downloads: each row is a self-contained box; titles and notes wrap
+     to a second line inside their own row instead of truncating to
+     "W..."/"In..."/"Mo...", and the first row's bar plus its
+     "Saved for offline" line stay inside that row. */
+  #features .fdemo[data-demo="download"] .ui-eyebrow{font-size:7px}
+  #features .fdemo[data-demo="download"] .mt-h{font-size:12px;line-height:1.1}
+  #features .fdemo[data-demo="download"] .ui-dl-meta{font-size:7.5px;line-height:1.2;margin-top:1px}
+  #features .fdemo[data-demo="download"] .poc-dl-row{flex:1 1 0;min-height:0;padding:2px 0;gap:7px;align-items:center;overflow:hidden}
+  #features .fdemo[data-demo="download"] .poc-thumb{width:22px;height:22px;border-radius:9px}
+  #features .fdemo[data-demo="download"] .poc-dl-mid{gap:1px;min-width:0}
+  #features .fdemo[data-demo="download"] .poc-dl-mid .fd-file{font-size:10px;line-height:1.15}
+  #features .fdemo[data-demo="download"] .poc-dl-mid .fd-pct{font-size:9px}
+  #features .fdemo[data-demo="download"] .fd-bar{height:3px}
+  #features .fdemo[data-demo="download"] .fd-saved{font-size:8px;line-height:1.15}
+  #features .fdemo[data-demo="download"] .poc-dl-name{font-size:9.5px;line-height:1.15;white-space:normal;overflow:visible;text-overflow:clip}
+  #features .fdemo[data-demo="download"] .poc-dl-sub{font-size:7.5px;line-height:1.15;white-space:normal;overflow:visible;text-overflow:clip}
+  #features .fdemo[data-demo="download"] .poc-saved{font-size:8px;padding:2px 7px;flex:none}
+
+  /* Jam: a smaller orbit and a compact, fully in-flow footer — session
+     code on one line, the listening status on its own line beneath it,
+     both ending well above the window's mini-player strip. */
+  #features .poc-jamdemo .ui-eyebrow{font-size:7px}
+  #features .poc-jamdemo .mt-h{font-size:12px;line-height:1.1}
+  #features .poc-jamdemo .ui-orbit-wrap{flex:1 1 auto;min-height:0;gap:5px;padding-top:2px;overflow:hidden}
+  #features .poc-jamdemo .ui-orbit{width:min(31cqw,94px)}
+  #features .poc-jamdemo .ui-jamfoot{flex:none;flex-direction:column;gap:3px}
+  #features .poc-jamdemo .ui-jamcode{padding:4px 10px;gap:7px;border-radius:12px}
+  #features .poc-jamdemo .ui-jamcode-label{font-size:7px}
+  #features .poc-jamdemo .ui-jamcode b{font-size:11.5px}
+  #features .poc-jamdemo .ui-jamstat{font-size:8.5px;line-height:1.2}
+
+  /* Theme window: same slack treatment for its poster and rows. */
+  #features .poc-theme .mt-h{font-size:12px;line-height:1.1}
+  #features .poc-theme .mt-poster{overflow:hidden}
+  #features .poc-theme .mt-row{overflow:hidden}
+}
+@media(max-width:380px){
+  #features .poc-jamdemo .ui-orbit{width:min(28cqw,84px)}
+  #features .poc-home .poc-poster b{font-size:8.5px}
+  #features .poc-home .poc-poster i{font-size:6.5px}
+  /* Narrowest phones: extra slack in the lyrics window so even a 1.5x
+     text scale keeps the controls and the last lyric line inside. */
+  #features .poc-np .ui-np-art{min-height:20px}
+  #features .poc-np .ui-ctl{width:16px;height:16px}
+  #features .poc-np .ui-ctl.ui-play{width:20px;height:20px}
+  #features .poc-np .poc-line{font-size:8px;line-height:1.15}
+  #features .poc-np .ui-tabs{margin-bottom:3px;padding-bottom:3px}
+  #features .poc-np .ui-lyrcard{margin-top:3px;padding-top:3px}
+}
+/* Narrow two-column widths (tablets, 621-920px): the Search and
+   Downloads cards sit in a single ~300-430px column there too, so they
+   get the same no-overlap budgeting inside their 4:3 frames. */
+@media(min-width:621px) and (max-width:920px){
+  #features .poc-sq .mt-main{overflow:hidden}
+  #features .poc-sq .poc-sq-rows{flex:1 1 auto;min-height:0;justify-content:space-evenly;overflow:hidden}
+  #features .poc-sq .poc-sq-row{flex:none;overflow:hidden}
+  #features .poc-sq .poc-sq-queue{flex:none}
+  #features .fdemo[data-demo="download"] .mt-main{overflow:hidden}
+  #features .fdemo[data-demo="download"] .poc-dl-row{overflow:hidden}
+  #features .fdemo[data-demo="download"] .poc-dl-name,
+  #features .fdemo[data-demo="download"] .poc-dl-sub{white-space:normal;overflow:visible;text-overflow:clip}
+}
 </style>
 </head>
 <body>
