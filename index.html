@@ -1956,6 +1956,153 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
   .demo-switch{order:2;margin-top:20px}
   #demoStage{order:1}
 }
+
+/* Strict 4:3 demo frames at EVERY width. The demo frame in the Features
+   section is a 4:3 box (wider than tall) on desktop, on tablets and on
+   phones alike: it never follows its content's height and never turns
+   portrait. Every earlier ratio override above (the taller phone frames,
+   the portrait search frame, the content-height frames) is superseded by
+   the rule below, and each window's inside is compacted to fit the 4:3
+   box instead: tighter rails, bars, rows and type, with the flexible
+   blocks (posters, rows, lyric lines, orbit) absorbing the exact height
+   the frame gives them. The earlier phone fixes stay in force inside the
+   frame: the Hits today pills stay whole, the Library rows stay in one
+   column inside the window, the lyrics block keeps clear of the
+   lyric-card label, and the Downloads rows keep their own height. */
+#features .poc-demo{aspect-ratio:4/3!important}
+
+@media(min-width:921px){
+  /* The search window sits in one narrow column at this width; with the
+     frame back at 4:3 its inside tightens so the three result rows and
+     the Up Next block fit without touching. */
+  #features .poc-sq{gap:8px}
+  #features .poc-sq .mt-h{font-size:13.5px}
+  #features .poc-sq .ui-eyebrow{margin-top:2px}
+  #features .poc-sq .poc-sq-mid b{font-size:11px}
+  #features .poc-sq .poc-sq-mid i{font-size:9px}
+}
+@media(min-width:621px) and (max-width:920px){
+  /* Single-column cards at tablet width get the same 4:3 frame; the two
+     naturally tall windows (Downloads, theme) compact to fit it. */
+  #features .fdemo[data-demo="download"] .poc-dl-row{padding:5px 0}
+  #features .fdemo[data-demo="download"] .poc-thumb{width:30px;height:30px;border-radius:11px}
+  #features .poc-theme .mt-poster{padding:7px 10px}
+  #features .poc-theme .mt-row{padding:4px 2px}
+}
+@media(max-width:620px){
+  /* Shared compaction for every demo window at phone width. */
+  #features .poc-demo{padding:10px}
+  #features .poc-demo .mt-rail{padding:8px 5px;gap:2px}
+  #features .poc-demo .mt-logo{width:13px;height:13px;margin-bottom:6px}
+  #features .poc-demo .mt-nav{font-size:7.5px;letter-spacing:.02em;padding:3px 5px;border-radius:9px}
+  #features .poc-demo .mt-main{padding:8px 9px 7px}
+  #features .poc-demo .mt-h{font-size:13px}
+  #features .poc-demo .ui-eyebrow{font-size:7.5px;margin-bottom:1px}
+  #features .poc-demo .mt-bottom{padding:5px 8px;gap:7px}
+  #features .poc-demo .mt-bthumb{width:18px;height:18px;border-radius:8px}
+  #features .poc-demo .mt-bplay{width:18px;height:18px}
+  #features .poc-demo .mt-bmid b{font-size:9px}
+  #features .poc-demo .mt-bmid i{font-size:8px}
+
+  /* Hits today: posters back in one row inside the 4:3 frame, sized by
+     the frame; the filter pills stay whole on their own line(s). */
+  #features .poc-home{gap:0}
+  #features .poc-home .poc-chips{margin-top:5px;gap:4px;flex-wrap:wrap}
+  #features .poc-home .poc-chips span{flex:none;font-size:9px;padding:3px 8px}
+  #features .poc-home .poc-posters{flex:1 1 auto;flex-direction:row;gap:5px;min-height:0;margin-top:6px}
+  #features .poc-home .poc-poster{flex:1 1 0;height:auto;min-height:0;padding:6px;border-radius:14px}
+  #features .poc-home .poc-poster b{font-size:9.5px}
+  #features .poc-home .poc-poster i{font-size:7px}
+  #features .poc-home .poc-onair{margin-top:6px;padding-top:6px;gap:8px}
+  #features .poc-home .fd-label{font-size:7.5px}
+  #features .poc-home .fd-track{font-size:9.5px}
+  #features .poc-home .fd-eq{height:14px}
+
+  /* Search: compact bar and rows, Up Next kept clear below them. */
+  #features .poc-sq{gap:0}
+  #features .poc-sq .poc-sq-bar{margin-top:4px;padding:4px 10px;font-size:10px}
+  #features .poc-sq .ui-eyebrow{margin-top:4px}
+  #features .poc-sq .poc-sq-rows{flex:1 1 auto;min-height:0;justify-content:space-evenly;margin-top:0}
+  #features .poc-sq .poc-sq-row{padding:2px 5px}
+  #features .poc-sq .poc-thumb{width:22px;height:22px;border-radius:8px}
+  #features .poc-sq .poc-sq-mid b{font-size:10.5px;line-height:1.2}
+  #features .poc-sq .poc-sq-mid i{font-size:8.5px;line-height:1.2}
+  #features .poc-sq .poc-sq-queue{margin-top:2px;padding-top:4px;gap:3px}
+  #features .poc-sq .poc-sq-queue .fd-bar{height:4px}
+  #features .poc-sq .fd-time{font-size:9.5px}
+
+  /* Library: one column of rows inside the window, spread over the
+     frame's height; account row and sync status stay on one line. */
+  #features .poc-sync{gap:0}
+  #features .poc-sync .ui-acct{margin-top:5px;padding:5px 7px;border-radius:12px;gap:7px}
+  #features .poc-sync .ui-avatar{width:22px;height:22px;font-size:10px}
+  #features .poc-sync .ui-acct-mid b{font-size:10.5px}
+  #features .poc-sync .ui-acct-mid i{font-size:8.5px}
+  #features .poc-sync .ui-acct-pill{display:block;font-size:7px;padding:2px 6px}
+  #features .poc-sync .fd-srows{flex:1 1 auto;flex-wrap:nowrap;flex-direction:column;justify-content:space-evenly;min-height:0}
+  #features .poc-sync .fd-srow{padding:3px 0;font-size:11px;width:100%}
+  #features .poc-sync .fd-srow .ck{width:15px;height:15px}
+  #features .poc-sync .fd-row{flex-wrap:nowrap}
+  #features .poc-sync .fd-status{min-width:74px;height:16px;font-size:10px;margin-left:0}
+  #features .poc-sync .fd-label{font-size:8.5px}
+
+  /* Synced lyrics: player column and lyrics column side by side again,
+     the lyric lines spread over the frame and the lyric-card label
+     pinned clear beneath them. */
+  #features .poc-np .mt-main{flex-direction:row;gap:10px}
+  #features .poc-np .ui-np-left{flex:0 1 42%;width:auto}
+  #features .poc-np .ui-np-art{flex:1 1 auto;height:auto;min-height:34px}
+  #features .poc-np .ui-np-right{flex:1 1 0;width:auto;border-left:1px solid var(--mwl);border-top:none;padding-left:10px;padding-top:0;margin-top:0;display:flex;flex-direction:column;min-width:0}
+  #features .poc-np .poc-song-t{font-size:12px}
+  #features .poc-np .poc-song-a{font-size:9px}
+  #features .poc-np .poc-prog{margin-top:6px;font-size:9px;gap:7px}
+  #features .poc-np .ui-controls{margin-top:5px;gap:2px}
+  #features .poc-np .ui-tabs{flex-wrap:wrap;gap:4px 8px;margin-bottom:6px;padding-bottom:5px}
+  #features .poc-np .ui-tabs span{font-size:7.5px;letter-spacing:.05em}
+  #features .poc-np .poc-lines{flex:1 1 auto;min-height:0;justify-content:space-evenly;gap:4px}
+  #features .poc-np .poc-line{font-size:10.5px;line-height:1.3}
+  #features .poc-np .ui-lyrcard{flex:none;margin-top:6px;padding-top:6px;font-size:8px}
+
+  /* Downloads: four rows share the frame's height, each keeping its
+     name-over-note stack and its status pill beside it. The rail
+     narrows so the middle column is wide enough for the longest
+     file name and its note. */
+  #features .fdemo[data-demo="download"]{gap:0}
+  #features .fdemo[data-demo="download"] .mtwin{grid-template-columns:46px minmax(0,1fr)}
+  #features .fdemo[data-demo="download"] .ui-dl-meta{font-size:8px;margin-top:1px}
+  #features .fdemo[data-demo="download"] .poc-dl-name{line-height:1.15}
+  #features .fdemo[data-demo="download"] .poc-dl-sub{line-height:1.15}
+  #features .fdemo[data-demo="download"] .fd-bar{height:4px}
+  #features .fdemo[data-demo="download"] .poc-dl-row{flex:1 1 auto;min-height:0;padding:3px 0;gap:8px}
+  #features .fdemo[data-demo="download"] .poc-thumb{width:26px;height:26px;border-radius:10px}
+  #features .fdemo[data-demo="download"] .poc-dl-mid{gap:2px}
+  #features .fdemo[data-demo="download"] .poc-dl-mid .fd-file{font-size:10.5px}
+  #features .fdemo[data-demo="download"] .poc-dl-mid .fd-pct{font-size:9.5px}
+  #features .fdemo[data-demo="download"] .fd-saved{font-size:8.5px}
+  #features .fdemo[data-demo="download"] .poc-dl-name{font-size:10px;line-height:1.2;white-space:normal;overflow:visible;text-overflow:clip}
+  #features .fdemo[data-demo="download"] .poc-dl-sub{font-size:8px;line-height:1.2;white-space:normal;overflow:visible;text-overflow:clip}
+  #features .fdemo[data-demo="download"] .poc-saved{font-size:8.5px;padding:3px 8px}
+
+  /* Theme: poster flexes to the frame, rows tighten. */
+  #features .poc-theme .mt-poster{padding:6px 9px;border-radius:14px}
+  #features .poc-theme .mt-poster b{font-size:11px}
+  #features .poc-theme .mt-poster i{font-size:9px}
+  #features .poc-theme .mt-row{padding:3px 2px}
+  #features .poc-theme .mt-thumb{width:18px;height:18px}
+
+  /* Jam: a smaller orbit centred in the 4:3 frame, footer clear of the
+     bottom strip. */
+  #features .poc-jamdemo .ui-orbit{width:min(38cqw,116px)}
+  #features .poc-jamdemo .ui-orbit-wrap{gap:6px;padding-top:2px}
+  #features .poc-jamdemo .ui-jamfoot{flex-direction:column;gap:4px}
+  #features .poc-jamdemo .ui-jamcode{padding:5px 10px;gap:8px}
+  #features .poc-jamdemo .ui-jamcode b{font-size:12px}
+  #features .poc-jamdemo .ui-jamstat{font-size:9px}
+}
+@media(max-width:380px){
+  #features .poc-jamdemo .ui-orbit{width:min(34cqw,104px)}
+  #features .poc-home .poc-chips span{font-size:8.5px;padding:3px 7px}
+}
 </style>
 </head>
 <body>
