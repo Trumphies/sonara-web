@@ -1886,6 +1886,76 @@ body.is-playing .dk-lyrics span{animation:fdWordDk 5.4s linear infinite}
 @media(max-width:380px){
   #features .poc-jamdemo .ui-orbit{width:min(40cqw,112px)}
 }
+
+/* Phone-width rebuild of the four cramped demo windows (Hits today,
+   Library, Synced lyrics, Downloads). Their frames were fixed-ratio boxes
+   whose inner blocks flexed down to fit, so on narrow phones — above all
+   with larger system text — poster labels were clipped mid-letter, the
+   Library rows wrapped sideways into a phantom second column outside the
+   window, lyric lines spilled over the lyric-card label and out of the
+   frame, and the Downloads rows collapsed onto each other. At phone width
+   these four frames now take the height their content actually needs, and
+   each window's inside is laid out so nothing has to squeeze: the Hits
+   posters stack full-width so their labels fit whole, the Library rows
+   stay in a single column inside the window, the lyrics panel gets its
+   own full-width block under the player, and the Downloads rows keep
+   their name-over-note stack with the status pill beside it. Desktop
+   frames keep their 4:3 ratio and layout. */
+@media(max-width:620px){
+  #features .poc-demo.poc-home,
+  #features .poc-demo.poc-sync,
+  #features .poc-demo.poc-np,
+  #features .poc-demo[data-demo="download"]{aspect-ratio:auto}
+
+  /* Hits today: posters become full-width bands, labels fit whole. */
+  #features .poc-home .poc-posters{flex:none;flex-direction:column;gap:8px}
+  #features .poc-home .poc-poster{flex:none;height:auto;min-height:58px;padding:10px 12px}
+  #features .poc-home .poc-poster b{font-size:13px}
+  #features .poc-home .poc-poster i{font-size:10.5px}
+
+  /* Library: rows stay in one column, nothing leaves the window. */
+  #features .poc-sync .fd-srows{flex:none;flex-wrap:nowrap;justify-content:flex-start}
+  #features .poc-sync .poc-sync-count{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #features .poc-sync .fd-status{height:20px}
+  #features .poc-sync .fd-row{flex-wrap:wrap;row-gap:2px}
+  #features .poc-sync .fd-status{min-width:88px;margin-left:auto}
+
+  /* Synced lyrics: player on top, lyrics in their own block below. */
+  #features .poc-np .mt-main{flex-direction:column;gap:14px}
+  #features .poc-np .ui-np-left{flex:none;width:100%}
+  #features .poc-np .ui-np-art{flex:none;height:104px;min-height:104px}
+  #features .poc-np .ui-np-right{flex:none;width:100%;border-left:none;border-top:1px solid var(--mwl);padding-left:0;padding-top:12px;margin-top:0}
+  #features .poc-np .poc-lines{flex:none;justify-content:flex-start;gap:9px}
+  #features .poc-np .poc-line{font-size:12.5px;line-height:1.35}
+  #features .poc-np .ui-lyrcard{margin-top:12px;padding-top:0}
+
+  /* Downloads: natural row heights, name over note, pill beside them. */
+  #features .fdemo[data-demo="download"] .poc-dl-row{flex:none;padding:9px 0}
+  #features .fdemo[data-demo="download"] .poc-dl-row:not(:first-of-type) .poc-dl-mid{flex-direction:column;align-items:stretch;gap:3px}
+  #features .fdemo[data-demo="download"] .poc-dl-name,
+  #features .fdemo[data-demo="download"] .poc-dl-sub{white-space:normal;overflow:visible;text-overflow:clip}
+  #features .fdemo[data-demo="download"] .poc-dl-mid .fd-file{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #features .fdemo[data-demo="download"] .poc-dl-mid .fd-pct{flex:none}
+
+  /* All four windows: rail labels keep a little slack so larger system
+     text cannot push them past the rail's edge. */
+  #features .poc-demo[data-demo="radio"] .mt-nav,
+  #features .poc-demo[data-demo="sync"] .mt-nav,
+  #features .poc-demo[data-demo="lyrics"] .mt-nav,
+  #features .poc-demo[data-demo="download"] .mt-nav{font-size:8px;letter-spacing:.02em;padding-left:5px;padding-right:5px}
+}
+
+/* Phone/Desktop preview switch on small screens: the hero is tall enough
+   that the switch used to land in the first screen's bottom strip, hidden
+   behind the fixed bottom tab bar (and the mini player above it), where it
+   could not be tapped until the page was scrolled. There it now sits
+   directly under the preview it toggles, beside the theme controls, clear
+   of both fixed bars; wider screens keep it above the preview. */
+@media(max-width:720px){
+  .player-stage{display:flex;flex-direction:column}
+  .demo-switch{order:2;margin-top:20px}
+  #demoStage{order:1}
+}
 </style>
 </head>
 <body>
